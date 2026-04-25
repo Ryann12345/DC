@@ -1,0 +1,7612 @@
+[
+  {
+    "word": "abandon",
+    "phonetic": "/əˈbændən/",
+    "meaning": "放弃；抛弃",
+    "example": "He abandoned his car in the snow. 他在雪地里放弃了他的车。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ability",
+    "phonetic": "/əˈbɪləti/",
+    "meaning": "能力；才能",
+    "example": "She has the ability to solve complex problems. 她有能力解决复杂问题。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "absorb",
+    "phonetic": "/əbˈsɔːrb/",
+    "meaning": "吸收；理解",
+    "example": "Plants absorb water from the soil. 植物从土壤中吸收水分。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "academic",
+    "phonetic": "/ˌækəˈdemɪk/",
+    "meaning": "学术的；学业的",
+    "example": "She has excellent academic performance. 她的学业成绩优秀。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "accept",
+    "phonetic": "/əkˈsept/",
+    "meaning": "接受；认可",
+    "example": "I accept your invitation. 我接受你的邀请。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "achieve",
+    "phonetic": "/əˈtʃiːv/",
+    "meaning": "实现；达到",
+    "example": "He achieved his goal through hard work. 他通过努力实现了目标。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "acknowledge",
+    "phonetic": "/əkˈnɒlɪdʒ/",
+    "meaning": "承认；确认",
+    "example": "He acknowledged his mistake. 他承认了自己的错误。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "acquire",
+    "phonetic": "/əˈkwaɪər/",
+    "meaning": "获得；习得",
+    "example": "She acquired new skills through training. 她通过培训获得了新技能。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "adapt",
+    "phonetic": "/əˈdæpt/",
+    "meaning": "适应；改编",
+    "example": "Animals adapt to their environment. 动物适应它们的环境。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "adequate",
+    "phonetic": "/ˈædɪkwət/",
+    "meaning": "充足的；适当的",
+    "example": "The supply is adequate for our needs. 供应足以满足我们的需求。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "adjust",
+    "phonetic": "/əˈdʒʌst/",
+    "meaning": "调整；适应",
+    "example": "Please adjust the seat to your height. 请根据你的身高调整座位。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "administration",
+    "phonetic": "/ədˌmɪnɪˈstreɪʃn/",
+    "meaning": "管理；行政",
+    "example": "The administration of the company is efficient. 公司的管理很高效。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "admire",
+    "phonetic": "/ədˈmaɪər/",
+    "meaning": "钦佩；赞赏",
+    "example": "I admire his courage. 我钦佩他的勇气。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "admit",
+    "phonetic": "/ədˈmɪt/",
+    "meaning": "承认；准许进入",
+    "example": "He admitted his guilt. 他承认了自己的罪行。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "adopt",
+    "phonetic": "/əˈdɒpt/",
+    "meaning": "采用；收养",
+    "example": "They adopted a new approach. 他们采用了新方法。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "advance",
+    "phonetic": "/ədˈvɑːns/",
+    "meaning": "前进；进展",
+    "example": "Science has made great advances. 科学取得了巨大进步。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "advantage",
+    "phonetic": "/ədˈvɑːntɪdʒ/",
+    "meaning": "优势；好处",
+    "example": "He has an advantage over others. 他比其他人有优势。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "adventure",
+    "phonetic": "/ədˈventʃər/",
+    "meaning": "冒险；奇遇",
+    "example": "Life is full of adventures. 生活充满冒险。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "advertise",
+    "phonetic": "/ˈædvətaɪz/",
+    "meaning": "广告；宣传",
+    "example": "They advertise on TV. 他们在电视上做广告。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "advocate",
+    "phonetic": "/ˈædvəkeɪt/",
+    "meaning": "提倡；拥护",
+    "example": "He advocates for environmental protection. 他提倡环境保护。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "affect",
+    "phonetic": "/əˈfekt/",
+    "meaning": "影响；感动",
+    "example": "Smoking affects health. 吸烟影响健康。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "afford",
+    "phonetic": "/əˈfɔːd/",
+    "meaning": "负担得起；提供",
+    "example": "I can't afford this car. 我买不起这辆车。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "afterward",
+    "phonetic": "/ˈɑːftəwərd/",
+    "meaning": "后来；以后",
+    "example": "Afterward",
+    "difficulty": 1,
+    "category": "2",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "agency",
+    "phonetic": "/ˈeɪdʒənsi/",
+    "meaning": "代理；机构",
+    "example": "They work for a travel agency. 他们在一家旅行社工作。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "agenda",
+    "phonetic": "/əˈdʒendə/",
+    "meaning": "议程；日程表",
+    "example": "What's on the agenda today? 今天的议程是什么？",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "aggressive",
+    "phonetic": "/əˈɡresɪv/",
+    "meaning": "侵略性的；有进取心的",
+    "example": "He has an aggressive business strategy. 他有积极进取的商业策略。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "agree",
+    "phonetic": "/əˈɡriː/",
+    "meaning": "同意；赞成",
+    "example": "I agree with your opinion. 我同意你的意见。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "agreement",
+    "phonetic": "/əˈɡriːmənt/",
+    "meaning": "协议；同意",
+    "example": "They signed an agreement. 他们签署了协议。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "agriculture",
+    "phonetic": "/ˈæɡrɪkʌltʃər/",
+    "meaning": "农业；农学",
+    "example": "Agriculture is important to the economy. 农业对经济很重要。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "aid",
+    "phonetic": "/eɪd/",
+    "meaning": "帮助；援助",
+    "example": "They provided aid to the victims. 他们向受害者提供援助。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "aim",
+    "phonetic": "/eɪm/",
+    "meaning": "目标；瞄准",
+    "example": "His aim is to become a doctor. 他的目标是成为一名医生。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "alarm",
+    "phonetic": "/əˈlɑːm/",
+    "meaning": "警报；惊慌",
+    "example": "The alarm went off at 6. 闹钟在6点响了。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "alert",
+    "phonetic": "/əˈlɜːt/",
+    "meaning": "警觉的；警惕的",
+    "example": "Be alert to danger. 警惕危险。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "alien",
+    "phonetic": "/ˈeɪliən/",
+    "meaning": "外国的；外星人",
+    "example": "The movie is about aliens. 这部电影是关于外星人的。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "alike",
+    "phonetic": "/əˈlaɪk/",
+    "meaning": "相似的；同样地",
+    "example": "The two brothers are very alike. 两兄弟非常相像。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "allocate",
+    "phonetic": "/ˈæləkeɪt/",
+    "meaning": "分配；拨出",
+    "example": "They allocated funds for the project. 他们为项目分配了资金。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "allow",
+    "phonetic": "/əˈlaʊ/",
+    "meaning": "允许；准许",
+    "example": "Smoking is not allowed here. 这里不允许吸烟。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ally",
+    "phonetic": "/ˈælaɪ/",
+    "meaning": "盟友；同盟国",
+    "example": "They were allies during the war. 战争期间他们是盟友。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "alter",
+    "phonetic": "/ˈɔːltər/",
+    "meaning": "改变；修改",
+    "example": "He altered his plan. 他改变了计划。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "alternative",
+    "phonetic": "/ɔːlˈtɜːnətɪv/",
+    "meaning": "替代的；选择",
+    "example": "We need an alternative plan. 我们需要一个替代方案。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "altitude",
+    "phonetic": "/ˈæltɪtjuːd/",
+    "meaning": "高度；海拔",
+    "example": "The mountain has a high altitude. 这座山海拔很高。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "amateur",
+    "phonetic": "/ˈæmətər/",
+    "meaning": "业余的；业余爱好者",
+    "example": "He is an amateur painter. 他是一名业余画家。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "amaze",
+    "phonetic": "/əˈmeɪz/",
+    "meaning": "使惊奇；使惊愕",
+    "example": "Her talent amazes me. 她的才华令我惊讶。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ambition",
+    "phonetic": "/æmˈbɪʃn/",
+    "meaning": "雄心；野心",
+    "example": "He has great ambitions. 他有远大的抱负。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ambitious",
+    "phonetic": "/æmˈbɪʃəs/",
+    "meaning": "有雄心的；野心勃勃的",
+    "example": "She is an ambitious young woman. 她是一个雄心勃勃的年轻女性。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "amend",
+    "phonetic": "/əˈmend/",
+    "meaning": "修改；修正",
+    "example": "They amended the law. 他们修改了法律。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "amount",
+    "phonetic": "/əˈmaʊnt/",
+    "meaning": "数量；总计",
+    "example": "A large amount of money was spent. 花了大量的钱。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ample",
+    "phonetic": "/ˈæmpl/",
+    "meaning": "丰富的；足够的",
+    "example": "We have ample time. 我们有充足的时间。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "analyze",
+    "phonetic": "/ˈænəlaɪz/",
+    "meaning": "分析；解析",
+    "example": "We need to analyze the data. 我们需要分析数据。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "analysis",
+    "phonetic": "/əˈnæləsɪs/",
+    "meaning": "分析；解析",
+    "example": "The analysis shows interesting results. 分析显示了有趣的结果。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ancestor",
+    "phonetic": "/ˈænsestər/",
+    "meaning": "祖先；祖宗",
+    "example": "Our ancestors came from Africa. 我们的祖先来自非洲。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "anchor",
+    "phonetic": "/ˈæŋkər/",
+    "meaning": "锚；抛锚",
+    "example": "The ship dropped anchor. 船抛锚了。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ancient",
+    "phonetic": "/ˈeɪnʃənt/",
+    "meaning": "古代的；古老的",
+    "example": "This is an ancient temple. 这是一座古老的寺庙。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "angle",
+    "phonetic": "/ˈæŋɡl/",
+    "meaning": "角度；观点",
+    "example": "Look at it from another angle. 从另一个角度看它。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "anniversary",
+    "phonetic": "/ˌænɪˈvɜːsəri/",
+    "meaning": "周年纪念日",
+    "example": "Today is their wedding anniversary. 今天是他们的结婚周年纪念日。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "announce",
+    "phonetic": "/əˈnaʊns/",
+    "meaning": "宣布；宣告",
+    "example": "They announced the winner. 他们宣布了获胜者。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "annoy",
+    "phonetic": "/əˈnɔɪ/",
+    "meaning": "使恼怒；打扰",
+    "example": "His behavior annoys me. 他的行为让我生气。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "annual",
+    "phonetic": "/ˈænjuəl/",
+    "meaning": "年度的；每年的",
+    "example": "This is an annual event. 这是一个年度活动。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "anonymous",
+    "phonetic": "/əˈnɒnɪməs/",
+    "meaning": "匿名的；无名的",
+    "example": "The donor wished to remain anonymous. 捐赠者希望保持匿名。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "answer",
+    "phonetic": "/ˈɑːnsər/",
+    "meaning": "回答；答案",
+    "example": "Please answer the question. 请回答问题。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "anticipate",
+    "phonetic": "/ænˈtɪsɪpeɪt/",
+    "meaning": "预期；期望",
+    "example": "We anticipate good results. 我们预期会有好结果。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "anxiety",
+    "phonetic": "/æŋˈzaɪəti/",
+    "meaning": "焦虑；忧虑",
+    "example": "She suffers from anxiety. 她患有焦虑症。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "anxious",
+    "phonetic": "/ˈæŋkʃəs/",
+    "meaning": "焦虑的；渴望的",
+    "example": "He is anxious about the exam. 他对考试感到焦虑。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "apologize",
+    "phonetic": "/əˈpɒlədʒaɪz/",
+    "meaning": "道歉；谢罪",
+    "example": "I apologize for being late. 我为迟到道歉。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "apparent",
+    "phonetic": "/əˈpærənt/",
+    "meaning": "明显的；表面上的",
+    "example": "His disappointment was apparent. 他的失望是明显的。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "appeal",
+    "phonetic": "/əˈpiːl/",
+    "meaning": "呼吁；吸引力",
+    "example": "The idea appeals to me. 这个想法吸引我。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "appear",
+    "phonetic": "/əˈpɪər/",
+    "meaning": "出现；显得",
+    "example": "She appears happy. 她看起来很高兴。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "appearance",
+    "phonetic": "/əˈpɪərəns/",
+    "meaning": "外观；出现",
+    "example": "Don't judge by appearance. 不要以貌取人。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "appendix",
+    "phonetic": "/əˈpendɪks/",
+    "meaning": "附录；阑尾",
+    "example": "See Appendix A for more details. 更多细节见附录A。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "appetite",
+    "phonetic": "/ˈæpɪtaɪt/",
+    "meaning": "食欲；欲望",
+    "example": "I have no appetite. 我没有胃口。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "applaud",
+    "phonetic": "/əˈplɔːd/",
+    "meaning": "鼓掌；称赞",
+    "example": "The audience applauded loudly. 观众大声鼓掌。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "appliance",
+    "phonetic": "/əˈplaɪəns/",
+    "meaning": "电器；装置",
+    "example": "This is a modern kitchen appliance. 这是一个现代厨房电器。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "applicant",
+    "phonetic": "/ˈæplɪkənt/",
+    "meaning": "申请人",
+    "example": "The company received many applicants. 公司收到了许多申请。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "application",
+    "phonetic": "/ˌæplɪˈkeɪʃn/",
+    "meaning": "应用；申请",
+    "example": "This is a new application of technology. 这是技术的新应用。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "apply",
+    "phonetic": "/əˈplaɪ/",
+    "meaning": "申请；应用",
+    "example": "You need to apply for the job. 你需要申请这份工作。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "appoint",
+    "phonetic": "/əˈpɔɪnt/",
+    "meaning": "任命；约定",
+    "example": "They appointed him manager. 他们任命他为经理。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "appointment",
+    "phonetic": "/əˈpɔɪntmənt/",
+    "meaning": "约会；任命",
+    "example": "I have an appointment with the doctor. 我和医生有个约会。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "appreciate",
+    "phonetic": "/əˈpriːʃieɪt/",
+    "meaning": "欣赏；感激",
+    "example": "I appreciate your help. 我感谢你的帮助。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "approach",
+    "phonetic": "/əˈprəʊtʃ/",
+    "meaning": "方法；接近",
+    "example": "We need a new approach. 我们需要一种新方法。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "appropriate",
+    "phonetic": "/əˈprəʊpriət/",
+    "meaning": "适当的；恰当的",
+    "example": "That's not an appropriate answer. 那不是一个恰当的答案。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "approval",
+    "phonetic": "/əˈpruːvəl/",
+    "meaning": "批准；同意",
+    "example": "We need your approval. 我们需要你的批准。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "approve",
+    "phonetic": "/əˈpruːv/",
+    "meaning": "批准；赞成",
+    "example": "Do you approve of this idea? 你赞成这个想法吗？",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "approximate",
+    "phonetic": "/əˈprɒksɪmət/",
+    "meaning": "近似的；大约",
+    "example": "This is an approximate number. 这是一个近似数字。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "apt",
+    "phonetic": "/æpt/",
+    "meaning": "恰当的；有...倾向的",
+    "example": "He is apt to forget things. 他容易忘事。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "arbitrary",
+    "phonetic": "/ˈɑːbɪtrəri/",
+    "meaning": "任意的；武断的",
+    "example": "That was an arbitrary decision. 那是一个武断的决定。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "arch",
+    "phonetic": "/ɑːtʃ/",
+    "meaning": "拱门；拱形",
+    "example": "The bridge has a beautiful arch. 这座桥有一个美丽的拱门。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "architect",
+    "phonetic": "/ˈɑːkɪtekt/",
+    "meaning": "建筑师；设计师",
+    "example": "He is a famous architect. 他是一位著名的建筑师。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "architecture",
+    "phonetic": "/ˈɑːkɪtektʃər/",
+    "meaning": "建筑学；建筑风格",
+    "example": "This is classical architecture. 这是古典建筑风格。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "argue",
+    "phonetic": "/ˈɑːɡjuː/",
+    "meaning": "争论；辩论",
+    "example": "They argued about politics. 他们争论政治问题。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "argument",
+    "phonetic": "/ˈɑːɡjumənt/",
+    "meaning": "争论；论点",
+    "example": "That's a strong argument. 那是一个有力的论点。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "arise",
+    "phonetic": "/əˈraɪz/",
+    "meaning": "出现；产生",
+    "example": "Problems may arise. 可能会出现问题。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "arithmetic",
+    "phonetic": "/əˈrɪθmətɪk/",
+    "meaning": "算术；计算",
+    "example": "He is good at arithmetic. 他擅长算术。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "arm",
+    "phonetic": "/ɑːm/",
+    "meaning": "手臂；武器",
+    "example": "He has strong arms. 他有强壮的手臂。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "army",
+    "phonetic": "/ˈɑːmi/",
+    "meaning": "军队；陆军",
+    "example": "He served in the army. 他在军队服役。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "around",
+    "phonetic": "/əˈraʊnd/",
+    "meaning": "在周围；大约",
+    "example": "Let's look around. 让我们四处看看。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "arouse",
+    "phonetic": "/əˈraʊz/",
+    "meaning": "引起；唤醒",
+    "example": "His speech aroused interest. 他的演讲引起了兴趣。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "arrange",
+    "phonetic": "/əˈreɪndʒ/",
+    "meaning": "安排；整理",
+    "example": "Let's arrange a meeting. 让我们安排一次会议。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "arrangement",
+    "phonetic": "/əˈreɪndʒmənt/",
+    "meaning": "安排；布置",
+    "example": "We made all the arrangements. 我们做了所有的安排。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "arrest",
+    "phonetic": "/əˈrest/",
+    "meaning": "逮捕；拘留",
+    "example": "The police arrested him. 警察逮捕了他。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "arrival",
+    "phonetic": "/əˈraɪvəl/",
+    "meaning": "到达；到来",
+    "example": "We waited for his arrival. 我们等待他的到来。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "arrive",
+    "phonetic": "/əˈraɪv/",
+    "meaning": "到达；抵达",
+    "example": "When will you arrive? 你什么时候到？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "arrow",
+    "phonetic": "/ˈærəʊ/",
+    "meaning": "箭头；箭",
+    "example": "Follow the arrow. 跟随箭头。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "art",
+    "phonetic": "/ɑːt/",
+    "meaning": "艺术；美术",
+    "example": "She studies art. 她学习艺术。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "artery",
+    "phonetic": "/ˈɑːtəri/",
+    "meaning": "动脉；要道",
+    "example": "The heart pumps blood through arteries. 心脏通过动脉泵血。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "article",
+    "phonetic": "/ˈɑːtɪkəl/",
+    "meaning": "文章；物品",
+    "example": "I read an interesting article. 我读了一篇有趣的文章。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "articulate",
+    "phonetic": "/ɑːˈtɪkjuleɪt/",
+    "meaning": "清晰表达；善于表达的",
+    "example": "She is very articulate. 她非常善于表达。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "artificial",
+    "phonetic": "/ˌɑːtɪˈfɪʃəl/",
+    "meaning": "人造的；假的",
+    "example": "This is artificial intelligence. 这是人工智能。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "artist",
+    "phonetic": "/ˈɑːtɪst/",
+    "meaning": "艺术家；画家",
+    "example": "He is a talented artist. 他是一位有才华的艺术家。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "artistic",
+    "phonetic": "/ɑːˈtɪstɪk/",
+    "meaning": "艺术的；有美感的",
+    "example": "She has artistic talent. 她有艺术天赋。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "as",
+    "phonetic": "/æz/",
+    "meaning": "作为；当...时",
+    "example": "As a teacher",
+    "difficulty": 1,
+    "category": "1",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ascend",
+    "phonetic": "/əˈsend/",
+    "meaning": "上升；攀登",
+    "example": "The plane ascended quickly. 飞机迅速上升。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ascertain",
+    "phonetic": "/ˌæsəˈteɪn/",
+    "meaning": "确定；查明",
+    "example": "We need to ascertain the facts. 我们需要查明事实。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ash",
+    "phonetic": "/æʃ/",
+    "meaning": "灰；灰烬",
+    "example": "The fire left ashes. 火留下了灰烬。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ashamed",
+    "phonetic": "/əˈʃeɪmd/",
+    "meaning": "羞愧的；惭愧的",
+    "example": "I feel ashamed of my behavior. 我为我的行为感到羞愧。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "aside",
+    "phonetic": "/əˈsaɪd/",
+    "meaning": "在旁边；离开",
+    "example": "Set aside some time for study. 留出一些时间学习。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ask",
+    "phonetic": "/ɑːsk/",
+    "meaning": "问；要求",
+    "example": "May I ask a question? 我可以问个问题吗？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "asleep",
+    "phonetic": "/əˈsliːp/",
+    "meaning": "睡着的；麻木的",
+    "example": "He is fast asleep. 他睡得很熟。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "aspect",
+    "phonetic": "/ˈæspekt/",
+    "meaning": "方面；样子",
+    "example": "We need to consider every aspect. 我们需要考虑每个方面。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assault",
+    "phonetic": "/əˈsɔːlt/",
+    "meaning": "攻击；袭击",
+    "example": "He was charged with assault. 他被指控袭击。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assemble",
+    "phonetic": "/əˈsembl/",
+    "meaning": "集合；组装",
+    "example": "They assembled in the hall. 他们在大厅集合。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assembly",
+    "phonetic": "/əˈsembli/",
+    "meaning": "集会；装配",
+    "example": "The assembly line is efficient. 装配线效率很高。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assert",
+    "phonetic": "/əˈsɜːt/",
+    "meaning": "断言；维护",
+    "example": "He asserted his innocence. 他断言自己是无辜的。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assess",
+    "phonetic": "/əˈses/",
+    "meaning": "评估；评价",
+    "example": "We need to assess the situation. 我们需要评估情况。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "asset",
+    "phonetic": "/ˈæset/",
+    "meaning": "资产；优点",
+    "example": "Knowledge is an important asset. 知识是重要的资产。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assign",
+    "phonetic": "/əˈsaɪn/",
+    "meaning": "分配；指派",
+    "example": "The teacher assigned homework. 老师布置了作业。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assignment",
+    "phonetic": "/əˈsaɪnmənt/",
+    "meaning": "任务；作业",
+    "example": "This is a difficult assignment. 这是一项困难的任务。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assist",
+    "phonetic": "/əˈsɪst/",
+    "meaning": "帮助；协助",
+    "example": "Can I assist you? 我能帮你吗？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assistance",
+    "phonetic": "/əˈsɪstəns/",
+    "meaning": "帮助；援助",
+    "example": "Thank you for your assistance. 谢谢你的帮助。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assistant",
+    "phonetic": "/əˈsɪstənt/",
+    "meaning": "助手；助理",
+    "example": "He works as an assistant. 他做助理工作。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "associate",
+    "phonetic": "/əˈsəʊʃieɪt/",
+    "meaning": "联想；交往",
+    "example": "I associate this song with my childhood. 我把这首歌和我的童年联系起来。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "association",
+    "phonetic": "/əˌsəʊʃiˈeɪʃən/",
+    "meaning": "协会；联想",
+    "example": "He is a member of the association. 他是协会的会员。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assume",
+    "phonetic": "/əˈsjuːm/",
+    "meaning": "假定；承担",
+    "example": "Let's assume he is right. 让我们假设他是对的。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assumption",
+    "phonetic": "/əˈsʌmpʃən/",
+    "meaning": "假定；假设",
+    "example": "That's a wrong assumption. 那是一个错误的假设。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assurance",
+    "phonetic": "/əˈʃʊərəns/",
+    "meaning": "保证；确信",
+    "example": "He gave me his assurance. 他向我保证。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "assure",
+    "phonetic": "/əˈʃʊə/",
+    "meaning": "保证；使确信",
+    "example": "I assure you everything is fine. 我向你保证一切都好。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "astonish",
+    "phonetic": "/əˈstɒnɪʃ/",
+    "meaning": "使惊讶",
+    "example": "His sudden arrival astonished us. 他的突然到来使我们惊讶。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "astronaut",
+    "phonetic": "/ˈæstrənɔːt/",
+    "meaning": "宇航员",
+    "example": "He dreamed of becoming an astronaut. 他梦想成为宇航员。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "atmosphere",
+    "phonetic": "/ˈætməsfɪər/",
+    "meaning": "气氛；大气",
+    "example": "The atmosphere was tense. 气氛很紧张。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "atom",
+    "phonetic": "/ˈætəm/",
+    "meaning": "原子",
+    "example": "Water is made of hydrogen and oxygen atoms. 水由氢原子和氧原子组成。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attach",
+    "phonetic": "/əˈtætʃ/",
+    "meaning": "附上；贴上",
+    "example": "Please attach your resume. 请附上你的简历。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attachment",
+    "phonetic": "/əˈtætʃmənt/",
+    "meaning": "附件；依恋",
+    "example": "Email attachments can contain viruses. 电子邮件附件可能包含病毒。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attack",
+    "phonetic": "/əˈtæk/",
+    "meaning": "攻击；袭击",
+    "example": "The enemy attacked at night. 敌人在夜间发动攻击。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attain",
+    "phonetic": "/əˈteɪn/",
+    "meaning": "达到；获得",
+    "example": "He attained his goal. 他达到了目标。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attempt",
+    "phonetic": "/əˈtempt/",
+    "meaning": "尝试；企图",
+    "example": "He attempted to break the record. 他试图打破记录。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attend",
+    "phonetic": "/əˈtend/",
+    "meaning": "出席；参加",
+    "example": "Will you attend the meeting? 你会参加会议吗？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attention",
+    "phonetic": "/əˈtenʃən/",
+    "meaning": "注意；注意力",
+    "example": "Pay attention to the teacher. 注意听老师讲课。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attitude",
+    "phonetic": "/ˈætɪtjuːd/",
+    "meaning": "态度；看法",
+    "example": "He has a positive attitude. 他有积极的态度。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attorney",
+    "phonetic": "/əˈtɜːni/",
+    "meaning": "律师",
+    "example": "You need to consult an attorney. 你需要咨询律师。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attract",
+    "phonetic": "/əˈtrækt/",
+    "meaning": "吸引；引起",
+    "example": "The show attracted many viewers. 这个节目吸引了很多观众。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attraction",
+    "phonetic": "/əˈtrækʃən/",
+    "meaning": "吸引；吸引力",
+    "example": "This is a major tourist attraction. 这是一个主要的旅游景点。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attractive",
+    "phonetic": "/əˈtræktɪv/",
+    "meaning": "有吸引力的；迷人的",
+    "example": "She is very attractive. 她很有吸引力。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "attribute",
+    "phonetic": "/əˈtrɪbjuːt/",
+    "meaning": "归因于；属性",
+    "example": "He attributes his success to hard work. 他把成功归因于努力工作。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "auction",
+    "phonetic": "/ˈɔːkʃən/",
+    "meaning": "拍卖",
+    "example": "The painting was sold at auction. 这幅画在拍卖会上售出。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "audience",
+    "phonetic": "/ˈɔːdiəns/",
+    "meaning": "观众；听众",
+    "example": "The audience applauded. 观众鼓掌了。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "audio",
+    "phonetic": "/ˈɔːdiəʊ/",
+    "meaning": "音频的；声音的",
+    "example": "This is an audio recording. 这是一个音频录音。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "audit",
+    "phonetic": "/ˈɔːdɪt/",
+    "meaning": "审计；查账",
+    "example": "They conduct an annual audit. 他们进行年度审计。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "auditorium",
+    "phonetic": "/ˌɔːdɪˈtɔːriəm/",
+    "meaning": "礼堂；观众席",
+    "example": "The meeting was held in the auditorium. 会议在礼堂举行。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "augment",
+    "phonetic": "/ɔːɡˈment/",
+    "meaning": "增加；增大",
+    "example": "He augmented his income with a second job. 他通过第二份工作增加收入。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "August",
+    "phonetic": "/ˈɔːɡəst/",
+    "meaning": "八月",
+    "example": "August is usually hot. 八月通常很热。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "aunt",
+    "phonetic": "/ɑːnt/",
+    "meaning": "阿姨；姑妈",
+    "example": "My aunt lives in Beijing. 我阿姨住在北京。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "authentic",
+    "phonetic": "/ɔːˈθentɪk/",
+    "meaning": "真实的；可信的",
+    "example": "This is an authentic painting. 这是一幅真品画作。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "author",
+    "phonetic": "/ˈɔːθər/",
+    "meaning": "作者；作家",
+    "example": "He is the author of this book. 他是这本书的作者。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "authority",
+    "phonetic": "/ɔːˈθɒrɪti/",
+    "meaning": "权威；当局",
+    "example": "He has authority over the team. 他对这个团队有权威。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "authorize",
+    "phonetic": "/ˈɔːθəraɪz/",
+    "meaning": "授权；批准",
+    "example": "He authorized the payment. 他批准了付款。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "auto",
+    "phonetic": "/ˈɔːtəʊ/",
+    "meaning": "汽车",
+    "example": "He bought a new auto. 他买了一辆新车。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "automatic",
+    "phonetic": "/ˌɔːtəˈmætɪk/",
+    "meaning": "自动的；无意识的",
+    "example": "This is an automatic door. 这是一扇自动门。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "automobile",
+    "phonetic": "/ˈɔːtəməbiːl/",
+    "meaning": "汽车",
+    "example": "He drives an expensive automobile. 他开一辆昂贵的汽车。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "autumn",
+    "phonetic": "/ˈɔːtəm/",
+    "meaning": "秋天",
+    "example": "Leaves fall in autumn. 秋天树叶飘落。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "auxiliary",
+    "phonetic": "/ɔːɡˈzɪliəri/",
+    "meaning": "辅助的；助动词",
+    "example": "This is an auxiliary verb. 这是一个助动词。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "available",
+    "phonetic": "/əˈveɪləbl/",
+    "meaning": "可用的；有空的",
+    "example": "Is this seat available? 这个座位有人吗？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "avenue",
+    "phonetic": "/ˈævənjuː/",
+    "meaning": "大街；林荫道",
+    "example": "We walked down the avenue. 我们沿着大街走。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "average",
+    "phonetic": "/ˈævərɪdʒ/",
+    "meaning": "平均的；普通的",
+    "example": "The average temperature is 20 degrees. 平均气温是20度。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "avert",
+    "phonetic": "/əˈvɜːt/",
+    "meaning": "避免；转移",
+    "example": "He averted his eyes. 他转移了目光。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "aviation",
+    "phonetic": "/ˌeɪviˈeɪʃən/",
+    "meaning": "航空；飞行学",
+    "example": "He works in aviation. 他在航空业工作。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "avoid",
+    "phonetic": "/əˈvɔɪd/",
+    "meaning": "避免；躲避",
+    "example": "Try to avoid making mistakes. 尽量避免犯错。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "await",
+    "phonetic": "/əˈweɪt/",
+    "meaning": "等候；期待",
+    "example": "We await your reply. 我们等待你的回复。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "awake",
+    "phonetic": "/əˈweɪk/",
+    "meaning": "醒着的；唤醒",
+    "example": "Is he awake yet? 他醒了吗？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "award",
+    "phonetic": "/əˈwɔːd/",
+    "meaning": "奖励；奖品",
+    "example": "He won an award. 他获得了一个奖项。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "aware",
+    "phonetic": "/əˈweə/",
+    "meaning": "意识到的；知道的",
+    "example": "Are you aware of the risk? 你意识到风险了吗？",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "away",
+    "phonetic": "/əˈweɪ/",
+    "meaning": "离开；远离",
+    "example": "Go away! 走开！",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "awful",
+    "phonetic": "/ˈɔːfəl/",
+    "meaning": "可怕的；糟糕的",
+    "example": "That's awful news. 那是可怕的消息。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "awkward",
+    "phonetic": "/ˈɔːkwəd/",
+    "meaning": "尴尬的；笨拙的",
+    "example": "He felt awkward. 他感到尴尬。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ax",
+    "phonetic": "/æks/",
+    "meaning": "斧头",
+    "example": "He cut wood with an ax. 他用斧头砍柴。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "axis",
+    "phonetic": "/ˈæksɪs/",
+    "meaning": "轴；轴线",
+    "example": "The Earth rotates on its axis. 地球绕地轴旋转。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "baby",
+    "phonetic": "/ˈbeɪbi/",
+    "meaning": "婴儿；宝贝",
+    "example": "She is expecting a baby. 她怀孕了。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bachelor",
+    "phonetic": "/ˈbætʃələr/",
+    "meaning": "学士；单身汉",
+    "example": "He has a bachelor's degree. 他有学士学位。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "back",
+    "phonetic": "/bæk/",
+    "meaning": "后面；返回",
+    "example": "Let's go back. 让我们回去。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "background",
+    "phonetic": "/ˈbækɡraʊnd/",
+    "meaning": "背景；经历",
+    "example": "He has a military background. 他有军事背景。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "backward",
+    "phonetic": "/ˈbækwəd/",
+    "meaning": "向后的；落后的",
+    "example": "He took a backward step. 他向后退了一步。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bacteria",
+    "phonetic": "/bækˈtɪəriə/",
+    "meaning": "细菌",
+    "example": "Bacteria can cause disease. 细菌会引起疾病。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bad",
+    "phonetic": "/bæd/",
+    "meaning": "坏的；不好的",
+    "example": "That's a bad idea. 那是个坏主意。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "badge",
+    "phonetic": "/bædʒ/",
+    "meaning": "徽章；标记",
+    "example": "He wore a police badge. 他戴着警察徽章。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "badly",
+    "phonetic": "/ˈbædli/",
+    "meaning": "严重地；非常",
+    "example": "He was badly injured. 他受了重伤。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "badminton",
+    "phonetic": "/ˈbædmɪntən/",
+    "meaning": "羽毛球",
+    "example": "They play badminton every weekend. 他们每个周末都打羽毛球。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bag",
+    "phonetic": "/bæɡ/",
+    "meaning": "袋子；包",
+    "example": "Put it in your bag. 把它放进你的包里。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "baggage",
+    "phonetic": "/ˈbæɡɪdʒ/",
+    "meaning": "行李",
+    "example": "We have too much baggage. 我们行李太多了。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 1
+  },
+  {
+    "word": "bake",
+    "phonetic": "/beɪk/",
+    "meaning": "烤；烘焙",
+    "example": "She baked a cake. 她烤了一个蛋糕。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "balance",
+    "phonetic": "/ˈbæləns/",
+    "meaning": "平衡；余额",
+    "example": "Can you balance on one foot? 你能单脚平衡吗？",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "balcony",
+    "phonetic": "/ˈbælkəni/",
+    "meaning": "阳台",
+    "example": "We sat on the balcony. 我们坐在阳台上。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bald",
+    "phonetic": "/bɔːld/",
+    "meaning": "秃头的；光秃的",
+    "example": "He started going bald at 30. 他30岁开始秃顶。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ball",
+    "phonetic": "/bɔːl/",
+    "meaning": "球；舞会",
+    "example": "Play ball with me. 和我一起玩球。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "balloon",
+    "phonetic": "/bəˈluːn/",
+    "meaning": "气球",
+    "example": "The children love balloons. 孩子们喜欢气球。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ballot",
+    "phonetic": "/ˈbælət/",
+    "meaning": "投票；选票",
+    "example": "We cast our ballots. 我们投了票。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bamboo",
+    "phonetic": "/ˌbæmˈbuː/",
+    "meaning": "竹子",
+    "example": "Pandas eat bamboo. 熊猫吃竹子。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ban",
+    "phonetic": "/bæn/",
+    "meaning": "禁止；禁令",
+    "example": "Smoking is banned here. 这里禁止吸烟。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "banana",
+    "phonetic": "/bəˈnɑːnə/",
+    "meaning": "香蕉",
+    "example": "Monkeys love bananas. 猴子喜欢香蕉。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "band",
+    "phonetic": "/bænd/",
+    "meaning": "乐队；带子",
+    "example": "The band played music. 乐队演奏音乐。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bandage",
+    "phonetic": "/ˈbændɪdʒ/",
+    "meaning": "绷带",
+    "example": "He wrapped a bandage around his arm. 他用绷带包扎手臂。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bang",
+    "phonetic": "/bæŋ/",
+    "meaning": "猛击；砰然声",
+    "example": "There was a loud bang. 有一声巨响。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bank",
+    "phonetic": "/bæŋk/",
+    "meaning": "银行；河岸",
+    "example": "I need to go to the bank. 我需要去银行。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "banker",
+    "phonetic": "/ˈbæŋkər/",
+    "meaning": "银行家",
+    "example": "He works as a banker. 他是银行家。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bankrupt",
+    "phonetic": "/ˈbæŋkrʌpt/",
+    "meaning": "破产的；使破产",
+    "example": "The company went bankrupt. 公司破产了。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "banner",
+    "phonetic": "/ˈbænər/",
+    "meaning": "横幅；旗帜",
+    "example": "They carried banners in the parade. 他们在游行中举着横幅。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bar",
+    "phonetic": "/bɑːr/",
+    "meaning": "酒吧；条",
+    "example": "Let's meet at the bar. 让我们在酒吧见面。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "barbecue",
+    "phonetic": "/ˈbɑːbɪkjuː/",
+    "meaning": "烧烤",
+    "example": "We had a barbecue in the yard. 我们在院子里烧烤。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "barber",
+    "phonetic": "/ˈbɑːbər/",
+    "meaning": "理发师",
+    "example": "I need a haircut from the barber. 我需要理发师剪头发。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bare",
+    "phonetic": "/beə/",
+    "meaning": "赤裸的；光秃的",
+    "example": "The tree is bare in winter. 冬天树光秃秃的。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "barely",
+    "phonetic": "/ˈbeəli/",
+    "meaning": "仅仅；几乎不",
+    "example": "He barely passed the exam. 他勉强通过了考试。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bargain",
+    "phonetic": "/ˈbɑːɡɪn/",
+    "meaning": "讨价还价；便宜货",
+    "example": "Let's bargain for a better price. 让我们讨价还价，争取更好的价格。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bark",
+    "phonetic": "/bɑːk/",
+    "meaning": "吠叫；树皮",
+    "example": "The dog barked at strangers. 狗对陌生人吠叫。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "barn",
+    "phonetic": "/bɑːn/",
+    "meaning": "谷仓；牲口棚",
+    "example": "They stored hay in the barn. 他们把干草储存在谷仓里。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "barrel",
+    "phonetic": "/ˈbærəl/",
+    "meaning": "桶；枪管",
+    "example": "Oil is measured in barrels. 石油以桶计量。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "barrier",
+    "phonetic": "/ˈbæriər/",
+    "meaning": "障碍；屏障",
+    "example": "There is a language barrier. 存在语言障碍。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "base",
+    "phonetic": "/beɪs/",
+    "meaning": "基础；底部",
+    "example": "The base of the mountain is wide. 山的底部很宽。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "baseball",
+    "phonetic": "/ˈbeɪsbɔːl/",
+    "meaning": "棒球",
+    "example": "Americans love baseball. 美国人喜欢棒球。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "basic",
+    "phonetic": "/ˈbeɪsɪk/",
+    "meaning": "基本的；基础的",
+    "example": "This is basic knowledge. 这是基础知识。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "basin",
+    "phonetic": "/ˈbeɪsɪn/",
+    "meaning": "盆；盆地",
+    "example": "Water collected in the basin. 水聚集在盆里。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "basis",
+    "phonetic": "/ˈbeɪsɪs/",
+    "meaning": "基础；根据",
+    "example": "On what basis do you say that? 你凭什么这么说？",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "basket",
+    "phonetic": "/ˈbɑːskɪt/",
+    "meaning": "篮子",
+    "example": "She carried a basket of flowers. 她提着一篮花。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "basketball",
+    "phonetic": "/ˈbɑːskɪtbɔːl/",
+    "meaning": "篮球",
+    "example": "We play basketball after school. 我们放学后打篮球。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bat",
+    "phonetic": "/bæt/",
+    "meaning": "蝙蝠；球棒",
+    "example": "Bats fly at night. 蝙蝠在夜间飞行。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "batch",
+    "phonetic": "/bætʃ/",
+    "meaning": "一批；一组",
+    "example": "We baked a batch of cookies. 我们烤了一批饼干。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bath",
+    "phonetic": "/bɑːθ/",
+    "meaning": "洗澡；浴室",
+    "example": "I need a bath. 我需要洗澡。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bathe",
+    "phonetic": "/beɪð/",
+    "meaning": "洗澡；游泳",
+    "example": "Let's bathe in the river. 让我们在河里洗澡。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bathroom",
+    "phonetic": "/ˈbɑːθruːm/",
+    "meaning": "浴室；厕所",
+    "example": "Where is the bathroom? 洗手间在哪里？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "battery",
+    "phonetic": "/ˈbætəri/",
+    "meaning": "电池；炮兵连",
+    "example": "The battery is dead. 电池没电了。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "battle",
+    "phonetic": "/ˈbætl/",
+    "meaning": "战斗；战役",
+    "example": "It was a fierce battle. 那是一场激烈的战斗。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bay",
+    "phonetic": "/beɪ/",
+    "meaning": "海湾；犬吠",
+    "example": "We anchored in the bay. 我们在海湾抛锚。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "be",
+    "phonetic": "/biː/",
+    "meaning": "是；存在",
+    "example": "To be or not to be. 生存还是毁灭。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beach",
+    "phonetic": "/biːtʃ/",
+    "meaning": "海滩；海滨",
+    "example": "We went to the beach. 我们去了海滩。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beam",
+    "phonetic": "/biːm/",
+    "meaning": "横梁；光线",
+    "example": "The beam supported the ceiling. 横梁支撑着天花板。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bean",
+    "phonetic": "/biːn/",
+    "meaning": "豆子",
+    "example": "We had beans for dinner. 我们晚餐吃了豆子。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bear",
+    "phonetic": "/beə/",
+    "meaning": "熊；忍受",
+    "example": "I can't bear this noise. 我受不了这噪音。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beard",
+    "phonetic": "/bɪəd/",
+    "meaning": "胡须",
+    "example": "He grew a long beard. 他留了长胡子。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beast",
+    "phonetic": "/biːst/",
+    "meaning": "野兽；畜生",
+    "example": "The lion is a fierce beast. 狮子是凶猛的野兽。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beat",
+    "phonetic": "/biːt/",
+    "meaning": "打；打败",
+    "example": "He beat his opponent. 他打败了对手。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beautiful",
+    "phonetic": "/ˈbjuːtɪfəl/",
+    "meaning": "美丽的；极好的",
+    "example": "She is beautiful. 她很漂亮。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beauty",
+    "phonetic": "/ˈbjuːti/",
+    "meaning": "美；美丽",
+    "example": "Beauty is subjective. 美是主观的。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "because",
+    "phonetic": "/bɪˈkɒz/",
+    "meaning": "因为",
+    "example": "I stayed home because it was raining. 因为下雨，我呆在家里。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "become",
+    "phonetic": "/bɪˈkʌm/",
+    "meaning": "变成；成为",
+    "example": "He became a doctor. 他成为了一名医生。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bed",
+    "phonetic": "/bed/",
+    "meaning": "床；河床",
+    "example": "I go to bed early. 我睡得早。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bedroom",
+    "phonetic": "/ˈbedruːm/",
+    "meaning": "卧室",
+    "example": "This is my bedroom. 这是我的卧室。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bee",
+    "phonetic": "/biː/",
+    "meaning": "蜜蜂",
+    "example": "Bees make honey. 蜜蜂酿蜜。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beef",
+    "phonetic": "/biːf/",
+    "meaning": "牛肉",
+    "example": "I don't eat beef. 我不吃牛肉。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beer",
+    "phonetic": "/bɪər/",
+    "meaning": "啤酒",
+    "example": "Do you like beer? 你喜欢啤酒吗？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "before",
+    "phonetic": "/bɪˈfɔː/",
+    "meaning": "在...之前",
+    "example": "Think before you speak. 说话前先想想。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beforehand",
+    "phonetic": "/bɪˈfɔːhænd/",
+    "meaning": "预先；事先",
+    "example": "Let me know beforehand. 事先告诉我。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beg",
+    "phonetic": "/beɡ/",
+    "meaning": "乞求；请求",
+    "example": "He begged for mercy. 他乞求怜悯。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "begin",
+    "phonetic": "/bɪˈɡɪn/",
+    "meaning": "开始；着手",
+    "example": "Let's begin now. 让我们现在开始。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beginning",
+    "phonetic": "/bɪˈɡɪnɪŋ/",
+    "meaning": "开始；开端",
+    "example": "This is just the beginning. 这仅仅是个开始。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "behalf",
+    "phonetic": "/bɪˈhɑːf/",
+    "meaning": "代表；利益",
+    "example": "I'm speaking on his behalf. 我代表他发言。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "behave",
+    "phonetic": "/bɪˈheɪv/",
+    "meaning": "表现；举止",
+    "example": "Behave yourself! 规矩点！",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "behavior",
+    "phonetic": "/bɪˈheɪvjər/",
+    "meaning": "行为；举止",
+    "example": "His behavior was unacceptable. 他的行为不可接受。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "behind",
+    "phonetic": "/bɪˈhaɪnd/",
+    "meaning": "在...后面",
+    "example": "Look behind you. 看你后面。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "being",
+    "phonetic": "/ˈbiːɪŋ/",
+    "meaning": "存在；生物",
+    "example": "Human beings are social creatures. 人类是社会生物。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "belief",
+    "phonetic": "/bɪˈliːf/",
+    "meaning": "相信；信念",
+    "example": "That's my belief. 那是我的信念。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "believe",
+    "phonetic": "/bɪˈliːv/",
+    "meaning": "相信；认为",
+    "example": "I believe in you. 我相信你。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bell",
+    "phonetic": "/bel/",
+    "meaning": "钟；铃",
+    "example": "Ring the bell. 按门铃。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "belly",
+    "phonetic": "/ˈbeli/",
+    "meaning": "肚子；腹部",
+    "example": "His belly is full. 他的肚子饱了。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "belong",
+    "phonetic": "/bɪˈlɒŋ/",
+    "meaning": "属于；应归入",
+    "example": "This belongs to me. 这是我的。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "below",
+    "phonetic": "/bɪˈləʊ/",
+    "meaning": "在...下面",
+    "example": "Look below. 看下面。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "belt",
+    "phonetic": "/belt/",
+    "meaning": "腰带；地带",
+    "example": "Fasten your seat belt. 系好安全带。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bench",
+    "phonetic": "/bentʃ/",
+    "meaning": "长凳；工作台",
+    "example": "They sat on a bench. 他们坐在长凳上。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bend",
+    "phonetic": "/bend/",
+    "meaning": "弯曲；使弯曲",
+    "example": "Don't bend the rules. 不要通融。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beneath",
+    "phonetic": "/bɪˈniːθ/",
+    "meaning": "在...下方",
+    "example": "What lies beneath? 下面是什么？",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beneficial",
+    "phonetic": "/ˌbenɪˈfɪʃəl/",
+    "meaning": "有益的；有利的",
+    "example": "Exercise is beneficial. 运动是有益的。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "benefit",
+    "phonetic": "/ˈbenɪfɪt/",
+    "meaning": "利益；好处",
+    "example": "What's the benefit? 好处是什么？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bent",
+    "phonetic": "/bent/",
+    "meaning": "弯曲的；决心的",
+    "example": "He is bent on success. 他决心要成功。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "berry",
+    "phonetic": "/ˈberi/",
+    "meaning": "浆果",
+    "example": "Strawberries are berries. 草莓是浆果。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beside",
+    "phonetic": "/bɪˈsaɪd/",
+    "meaning": "在旁边；和...相比",
+    "example": "Sit beside me. 坐在我旁边。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "besides",
+    "phonetic": "/bɪˈsaɪdz/",
+    "meaning": "此外；而且",
+    "example": "Besides",
+    "difficulty": 1,
+    "category": "1",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "best",
+    "phonetic": "/best/",
+    "meaning": "最好的；最好地",
+    "example": "This is the best. 这是最好的。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bet",
+    "phonetic": "/bet/",
+    "meaning": "打赌；赌注",
+    "example": "I bet you're wrong. 我打赌你错了。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "betray",
+    "phonetic": "/bɪˈtreɪ/",
+    "meaning": "背叛；出卖",
+    "example": "He betrayed his friends. 他背叛了朋友。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "better",
+    "phonetic": "/ˈbetə/",
+    "meaning": "更好的；更好地",
+    "example": "This is better. 这个更好。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "between",
+    "phonetic": "/bɪˈtwiːn/",
+    "meaning": "在...之间",
+    "example": "Choose between A and B. 在A和B之间选择。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beverage",
+    "phonetic": "/ˈbevərɪdʒ/",
+    "meaning": "饮料",
+    "example": "We offer various beverages. 我们提供各种饮料。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beware",
+    "phonetic": "/bɪˈweə/",
+    "meaning": "当心；小心",
+    "example": "Beware of danger. 当心危险。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "beyond",
+    "phonetic": "/bɪˈjɒnd/",
+    "meaning": "超出；在远处",
+    "example": "It's beyond my reach. 这超出了我的能力。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bias",
+    "phonetic": "/ˈbaɪəs/",
+    "meaning": "偏见；偏心",
+    "example": "He has a bias against foreigners. 他对外国人有偏见。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "Bible",
+    "phonetic": "/ˈbaɪbl/",
+    "meaning": "圣经",
+    "example": "He reads the Bible. 他读圣经。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bibliography",
+    "phonetic": "/ˌbɪbliˈɒɡrəfi/",
+    "meaning": "参考书目",
+    "example": "Include a bibliography. 包含参考书目。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bicycle",
+    "phonetic": "/ˈbaɪsɪkəl/",
+    "meaning": "自行车",
+    "example": "I ride a bicycle to work. 我骑自行车上班。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bid",
+    "phonetic": "/bɪd/",
+    "meaning": "出价；投标",
+    "example": "He made a high bid. 他出了高价。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "big",
+    "phonetic": "/bɪɡ/",
+    "meaning": "大的；重要的",
+    "example": "This is a big house. 这是一座大房子。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bike",
+    "phonetic": "/baɪk/",
+    "meaning": "自行车",
+    "example": "I got a new bike. 我得到了一辆新自行车。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bill",
+    "phonetic": "/bɪl/",
+    "meaning": "账单；钞票",
+    "example": "Pay the bill. 付账单。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "billion",
+    "phonetic": "/ˈbɪljən/",
+    "meaning": "十亿",
+    "example": "The company is worth billions. 这家公司价值数十亿美元。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bin",
+    "phonetic": "/bɪn/",
+    "meaning": "箱子；容器",
+    "example": "Throw it in the bin. 把它扔进垃圾桶。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bind",
+    "phonetic": "/baɪnd/",
+    "meaning": "捆绑；约束",
+    "example": "He bound the package. 他捆扎了包裹。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "biography",
+    "phonetic": "/baɪˈɒɡrəfi/",
+    "meaning": "传记",
+    "example": "I'm reading a biography. 我在读一本传记。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "biology",
+    "phonetic": "/baɪˈɒlədʒi/",
+    "meaning": "生物学",
+    "example": "She studies biology. 她学习生物学。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bird",
+    "phonetic": "/bɜːd/",
+    "meaning": "鸟；鸟类",
+    "example": "Birds can fly. 鸟会飞。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "birth",
+    "phonetic": "/bɜːθ/",
+    "meaning": "出生；诞生",
+    "example": "The birth of a child is joyful. 孩子的出生是令人高兴的。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "birthday",
+    "phonetic": "/ˈbɜːθdeɪ/",
+    "meaning": "生日",
+    "example": "Today is my birthday. 今天是我的生日。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "biscuit",
+    "phonetic": "/ˈbɪskɪt/",
+    "meaning": "饼干",
+    "example": "Would you like a biscuit? 你想要块饼干吗？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bit",
+    "phonetic": "/bɪt/",
+    "meaning": "一点；少量",
+    "example": "A little bit more. 再多一点。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bite",
+    "phonetic": "/baɪt/",
+    "meaning": "咬；叮",
+    "example": "The dog bit him. 狗咬了他。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bitter",
+    "phonetic": "/ˈbɪtə/",
+    "meaning": "苦的；痛苦的",
+    "example": "This coffee is bitter. 这咖啡是苦的。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "black",
+    "phonetic": "/blæk/",
+    "meaning": "黑色的；黑人的",
+    "example": "I like black coffee. 我喜欢黑咖啡。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blackboard",
+    "phonetic": "/ˈblækbɔːd/",
+    "meaning": "黑板",
+    "example": "Write on the blackboard. 在黑板上写字。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blade",
+    "phonetic": "/bleɪd/",
+    "meaning": "刀片；叶片",
+    "example": "The blade is sharp. 刀片很锋利。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blame",
+    "phonetic": "/bleɪm/",
+    "meaning": "责备；责怪",
+    "example": "Don't blame me. 不要怪我。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blank",
+    "phonetic": "/blæŋk/",
+    "meaning": "空白的；茫然的",
+    "example": "My mind went blank. 我的脑子一片空白。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blanket",
+    "phonetic": "/ˈblæŋkɪt/",
+    "meaning": "毯子；覆盖物",
+    "example": "Wrap yourself in a blanket. 用毯子裹住自己。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blast",
+    "phonetic": "/blɑːst/",
+    "meaning": "爆炸；一阵",
+    "example": "The blast shattered windows. 爆炸震碎了窗户。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blaze",
+    "phonetic": "/bleɪz/",
+    "meaning": "火焰；燃烧",
+    "example": "The fire blazed all night. 火燃烧了一整夜。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bleed",
+    "phonetic": "/bliːd/",
+    "meaning": "流血；出血",
+    "example": "He was bleeding badly. 他流了很多血。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blend",
+    "phonetic": "/blend/",
+    "meaning": "混合；交融",
+    "example": "Blend the ingredients. 混合配料。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bless",
+    "phonetic": "/bles/",
+    "meaning": "祝福；保佑",
+    "example": "Bless you! 祝福你！",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blind",
+    "phonetic": "/blaɪnd/",
+    "meaning": "瞎的；盲目的",
+    "example": "He is blind in one eye. 他一只眼睛瞎了。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "block",
+    "phonetic": "/blɒk/",
+    "meaning": "块；街区",
+    "example": "Live on the next block. 住在下一个街区。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blood",
+    "phonetic": "/blʌd/",
+    "meaning": "血；血液",
+    "example": "He donated blood. 他献血了。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bloom",
+    "phonetic": "/bluːm/",
+    "meaning": "开花；花朵",
+    "example": "Roses bloom in spring. 玫瑰在春天开花。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blossom",
+    "phonetic": "/ˈblɒsəm/",
+    "meaning": "花；开花",
+    "example": "The tree is in blossom. 树开花了。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blow",
+    "phonetic": "/bləʊ/",
+    "meaning": "吹；打击",
+    "example": "The wind blew hard. 风刮得很猛。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blue",
+    "phonetic": "/bluː/",
+    "meaning": "蓝色的；沮丧的",
+    "example": "She was feeling blue. 她感到沮丧。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blueprint",
+    "phonetic": "/ˈbluːprɪnt/",
+    "meaning": "蓝图；设计图",
+    "example": "This is the blueprint. 这是蓝图。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "blush",
+    "phonetic": "/blʌʃ/",
+    "meaning": "脸红；羞愧",
+    "example": "She blushed with embarrassment. 她尴尬得脸红了。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "board",
+    "phonetic": "/bɔːd/",
+    "meaning": "木板；董事会",
+    "example": "We boarded the plane. 我们登机了。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "boast",
+    "phonetic": "/bəʊst/",
+    "meaning": "自夸；吹嘘",
+    "example": "He boasts about his wealth. 他吹嘘自己的财富。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "boat",
+    "phonetic": "/bəʊt/",
+    "meaning": "小船；轮船",
+    "example": "We went by boat. 我们坐船去的。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "body",
+    "phonetic": "/ˈbɒdi/",
+    "meaning": "身体；主体",
+    "example": "Exercise your body. 锻炼身体。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "boil",
+    "phonetic": "/bɔɪl/",
+    "meaning": "沸腾；煮沸",
+    "example": "Water boils at 100 degrees. 水在100度沸腾。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bold",
+    "phonetic": "/bəʊld/",
+    "meaning": "大胆的；黑体的",
+    "example": "That was a bold move. 那是一个大胆的举动。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bolt",
+    "phonetic": "/bəʊlt/",
+    "meaning": "螺栓；门闩",
+    "example": "Lock the bolt. 锁上门闩。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bomb",
+    "phonetic": "/bɒm/",
+    "meaning": "炸弹；轰炸",
+    "example": "The bomb exploded. 炸弹爆炸了。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bond",
+    "phonetic": "/bɒnd/",
+    "meaning": "纽带；债券",
+    "example": "We share a strong bond. 我们有着牢固的纽带。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bone",
+    "phonetic": "/bəʊn/",
+    "meaning": "骨头；骨骼",
+    "example": "He broke a bone. 他骨折了。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bonus",
+    "phonetic": "/ˈbəʊnəs/",
+    "meaning": "奖金；红利",
+    "example": "He received a year-end bonus. 他收到了年终奖金。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "book",
+    "phonetic": "/bʊk/",
+    "meaning": "书；预订",
+    "example": "I read a book. 我读了一本书。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bookcase",
+    "phonetic": "/ˈbʊkkeɪs/",
+    "meaning": "书架",
+    "example": "Put the book on the bookcase. 把书放在书架上。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "boom",
+    "phonetic": "/buːm/",
+    "meaning": "繁荣；隆隆声",
+    "example": "Business is booming. 生意兴隆。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "boot",
+    "phonetic": "/buːt/",
+    "meaning": "靴子；启动",
+    "example": "Put on your boots. 穿上你的靴子。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "booth",
+    "phonetic": "/buːð/",
+    "meaning": "摊位；小隔间",
+    "example": "We sat in a booth. 我们坐在一个小隔间里。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "border",
+    "phonetic": "/ˈbɔːdə/",
+    "meaning": "边界；边境",
+    "example": "We crossed the border. 我们越过了边境。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bore",
+    "phonetic": "/bɔː/",
+    "meaning": "使厌烦；钻孔",
+    "example": "The movie bored me. 这部电影让我厌烦。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "boring",
+    "phonetic": "/ˈbɔːrɪŋ/",
+    "meaning": "无聊的；令人厌烦的",
+    "example": "This is boring. 这很无聊。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "born",
+    "phonetic": "/bɔːn/",
+    "meaning": "出生的；天生的",
+    "example": "He was born in January. 他出生在一月。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "borrow",
+    "phonetic": "/ˈbɒrəʊ/",
+    "meaning": "借；借用",
+    "example": "Can I borrow your pen? 我可以借你的笔吗？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "boss",
+    "phonetic": "/bɒs/",
+    "meaning": "老板；上司",
+    "example": "My boss is strict. 我的老板很严格。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "both",
+    "phonetic": "/bəʊθ/",
+    "meaning": "两个都；双方",
+    "example": "Both are correct. 两个都正确。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bother",
+    "phonetic": "/ˈbɒðə/",
+    "meaning": "打扰；麻烦",
+    "example": "Don't bother me. 不要打扰我。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bottle",
+    "phonetic": "/ˈbɒtl/",
+    "meaning": "瓶子；一瓶",
+    "example": "Open the bottle. 打开瓶子。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bottom",
+    "phonetic": "/ˈbɒtəm/",
+    "meaning": "底部；尽头",
+    "example": "At the bottom of the page. 在页面底部。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bounce",
+    "phonetic": "/baʊns/",
+    "meaning": "弹跳；反弹",
+    "example": "The ball bounced high. 球弹得很高。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bound",
+    "phonetic": "/baʊnd/",
+    "meaning": "有义务的；跳跃",
+    "example": "He is bound by the contract. 他受合同约束。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "boundary",
+    "phonetic": "/ˈbaʊndəri/",
+    "meaning": "边界；界限",
+    "example": "That's the boundary. 那是边界。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bow",
+    "phonetic": "/baʊ/",
+    "meaning": "鞠躬；弓",
+    "example": "He bowed politely. 他礼貌地鞠躬。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bowl",
+    "phonetic": "/bəʊl/",
+    "meaning": "碗；碗状物",
+    "example": "Soup in a bowl. 碗里的汤。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "box",
+    "phonetic": "/bɒks/",
+    "meaning": "盒子；拳击",
+    "example": "Put it in a box. 把它放在盒子里。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "boy",
+    "phonetic": "/bɔɪ/",
+    "meaning": "男孩；儿子",
+    "example": "The boy is playing. 那个男孩在玩。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "boycott",
+    "phonetic": "/ˈbɔɪkɒt/",
+    "meaning": "抵制；联合抵制",
+    "example": "They boycotted the store. 他们抵制那家商店。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brain",
+    "phonetic": "/breɪn/",
+    "meaning": "脑；头脑",
+    "example": "Use your brain. 动动脑筋。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brake",
+    "phonetic": "/breɪk/",
+    "meaning": "刹车；制动",
+    "example": "Hit the brakes! 踩刹车！",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "branch",
+    "phonetic": "/brɑːntʃ/",
+    "meaning": "树枝；分支",
+    "example": "The tree has many branches. 这棵树有许多树枝。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brand",
+    "phonetic": "/brænd/",
+    "meaning": "品牌；商标",
+    "example": "This is a famous brand. 这是一个著名品牌。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brass",
+    "phonetic": "/brɑːs/",
+    "meaning": "黄铜；黄铜制品",
+    "example": "The instrument is made of brass. 这个乐器是黄铜做的。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brave",
+    "phonetic": "/breɪv/",
+    "meaning": "勇敢的；勇敢地面对",
+    "example": "He is a brave man. 他是一个勇敢的人。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "breach",
+    "phonetic": "/briːtʃ/",
+    "meaning": "违反；破坏",
+    "example": "That's a breach of contract. 那是违反合同的。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bread",
+    "phonetic": "/bred/",
+    "meaning": "面包",
+    "example": "I had bread for breakfast. 我早餐吃了面包。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "breadth",
+    "phonetic": "/bredθ/",
+    "meaning": "宽度；幅度",
+    "example": "The river has great breadth. 这条河很宽。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "break",
+    "phonetic": "/breɪk/",
+    "meaning": "打破；中断",
+    "example": "Don't break it. 不要打破它。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "breakfast",
+    "phonetic": "/ˈbrekfəst/",
+    "meaning": "早餐",
+    "example": "What's for breakfast? 早餐吃什么？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "breast",
+    "phonetic": "/brest/",
+    "meaning": "乳房；胸部",
+    "example": "She held the baby to her breast. 她把婴儿抱在怀里。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "breath",
+    "phonetic": "/breθ/",
+    "meaning": "呼吸；气息",
+    "example": "Take a deep breath. 深呼吸。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "breathe",
+    "phonetic": "/briːð/",
+    "meaning": "呼吸",
+    "example": "He couldn't breathe. 他无法呼吸。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "breed",
+    "phonetic": "/briːd/",
+    "meaning": "品种；繁殖",
+    "example": "This is a rare breed. 这是一个稀有品种。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "breeze",
+    "phonetic": "/briːz/",
+    "meaning": "微风；和风",
+    "example": "A gentle breeze blew. 微风吹过。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brick",
+    "phonetic": "/brɪk/",
+    "meaning": "砖；砖块",
+    "example": "The wall is made of bricks. 这墙是砖砌的。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bride",
+    "phonetic": "/braɪd/",
+    "meaning": "新娘",
+    "example": "The bride was beautiful. 新娘很漂亮。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bridge",
+    "phonetic": "/brɪdʒ/",
+    "meaning": "桥；桥梁",
+    "example": "Cross the bridge. 过桥。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brief",
+    "phonetic": "/briːf/",
+    "meaning": "简短的；摘要",
+    "example": "Keep it brief. 简短点。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bright",
+    "phonetic": "/braɪt/",
+    "meaning": "明亮的；聪明的",
+    "example": "It's a bright day. 这是一个晴天。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brilliant",
+    "phonetic": "/ˈbrɪljənt/",
+    "meaning": "杰出的；灿烂的",
+    "example": "She is brilliant. 她很杰出。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bring",
+    "phonetic": "/brɪŋ/",
+    "meaning": "带来；促使",
+    "example": "Bring me a cup. 给我拿个杯子来。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brink",
+    "phonetic": "/brɪŋk/",
+    "meaning": "边缘；边界",
+    "example": "We are on the brink of disaster. 我们处于灾难的边缘。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brisk",
+    "phonetic": "/brɪsk/",
+    "meaning": "轻快的；活泼的",
+    "example": "We took a brisk walk. 我们轻快地散步。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "broad",
+    "phonetic": "/brɔːd/",
+    "meaning": "宽的；广泛的",
+    "example": "He has broad shoulders. 他肩膀宽阔。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "broadcast",
+    "phonetic": "/ˈbrɔːdkɑːst/",
+    "meaning": "广播；播放",
+    "example": "They broadcast the news. 他们广播新闻。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "broken",
+    "phonetic": "/ˈbrəʊkən/",
+    "meaning": "破碎的；坏掉的",
+    "example": "The cup is broken. 杯子碎了。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bronze",
+    "phonetic": "/brɒnz/",
+    "meaning": "青铜；青铜色",
+    "example": "The statue is bronze. 这座雕像是青铜的。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brook",
+    "phonetic": "/brʊk/",
+    "meaning": "小溪；容忍",
+    "example": "We sat by the brook. 我们坐在小溪边。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "broom",
+    "phonetic": "/bruːm/",
+    "meaning": "扫帚",
+    "example": "Sweep with a broom. 用扫帚扫。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brother",
+    "phonetic": "/ˈbrʌðə/",
+    "meaning": "兄弟；同胞",
+    "example": "I have a brother. 我有一个兄弟。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brow",
+    "phonetic": "/braʊ/",
+    "meaning": "眉毛；额",
+    "example": "He raised his brow. 他扬起眉毛。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brown",
+    "phonetic": "/braʊn/",
+    "meaning": "棕色的；褐色的",
+    "example": "Her hair is brown. 她的头发是棕色的。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brush",
+    "phonetic": "/brʌʃ/",
+    "meaning": "刷子；刷",
+    "example": "Brush your teeth. 刷牙。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "brutal",
+    "phonetic": "/ˈbruːtl/",
+    "meaning": "残忍的；野蛮的",
+    "example": "That was a brutal attack. 那是一次残忍的袭击。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bubble",
+    "phonetic": "/ˈbʌbəl/",
+    "meaning": "气泡；泡影",
+    "example": "Blow bubbles. 吹泡泡。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bucket",
+    "phonetic": "/ˈbʌkɪt/",
+    "meaning": "水桶；一桶",
+    "example": "Carry water in a bucket. 用桶提水。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bud",
+    "phonetic": "/bʌd/",
+    "meaning": "芽；萌芽",
+    "example": "The trees are in bud. 树正在发芽。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "budget",
+    "phonetic": "/ˈbʌdʒɪt/",
+    "meaning": "预算；安排",
+    "example": "We need to budget carefully. 我们需要仔细安排预算。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "buffalo",
+    "phonetic": "/ˈbʌfələʊ/",
+    "meaning": "水牛；野牛",
+    "example": "We saw buffalo in the zoo. 我们在动物园看到了水牛。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bug",
+    "phonetic": "/bʌɡ/",
+    "meaning": "虫子；故障",
+    "example": "There's a bug in the program. 程序有个漏洞。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "build",
+    "phonetic": "/bɪld/",
+    "meaning": "建筑；建立",
+    "example": "They built a house. 他们建了一座房子。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "building",
+    "phonetic": "/ˈbɪldɪŋ/",
+    "meaning": "建筑物；建筑",
+    "example": "This is a tall building. 这是一座高楼。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bulb",
+    "phonetic": "/bʌlb/",
+    "meaning": "灯泡；球茎",
+    "example": "Change the light bulb. 换灯泡。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bulk",
+    "phonetic": "/bʌlk/",
+    "meaning": "体积；大量",
+    "example": "We bought in bulk. 我们大量购买。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bull",
+    "phonetic": "/bʊl/",
+    "meaning": "公牛；乐观者",
+    "example": "The bull charged. 公牛冲了过来。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bullet",
+    "phonetic": "/ˈbʊlɪt/",
+    "meaning": "子弹；枪弹",
+    "example": "He was shot by a bullet. 他被子弹击中了。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bulletin",
+    "phonetic": "/ˈbʊlɪtɪn/",
+    "meaning": "公告；公报",
+    "example": "Check the bulletin board. 查看公告栏。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bump",
+    "phonetic": "/bʌmp/",
+    "meaning": "碰撞；肿块",
+    "example": "I bumped into him. 我撞到了他。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bunch",
+    "phonetic": "/bʌntʃ/",
+    "meaning": "串；束",
+    "example": "A bunch of flowers. 一束花。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bundle",
+    "phonetic": "/ˈbʌndl/",
+    "meaning": "捆；包",
+    "example": "A bundle of clothes. 一捆衣服。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "burden",
+    "phonetic": "/ˈbɜːdən/",
+    "meaning": "负担；重担",
+    "example": "That's a heavy burden. 那是一个沉重的负担。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bureau",
+    "phonetic": "/ˈbjʊərəʊ/",
+    "meaning": "局；办事处",
+    "example": "He works at the weather bureau. 他在气象局工作。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "burn",
+    "phonetic": "/bɜːn/",
+    "meaning": "燃烧；烧伤",
+    "example": "The fire burned brightly. 火烧得很旺。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "burst",
+    "phonetic": "/bɜːst/",
+    "meaning": "爆发；爆炸",
+    "example": "The balloon burst. 气球爆了。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bury",
+    "phonetic": "/ˈberi/",
+    "meaning": "埋葬；埋藏",
+    "example": "They buried the treasure. 他们埋藏了宝藏。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bus",
+    "phonetic": "/bʌs/",
+    "meaning": "公共汽车",
+    "example": "Take the bus. 坐公共汽车。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "business",
+    "phonetic": "/ˈbɪznɪs/",
+    "meaning": "生意；业务",
+    "example": "How's business? 生意怎么样？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "busy",
+    "phonetic": "/ˈbɪzi/",
+    "meaning": "忙碌的；繁忙的",
+    "example": "I'm very busy. 我很忙。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "but",
+    "phonetic": "/bʌt/",
+    "meaning": "但是；而是",
+    "example": "But I don't agree. 但我不同意。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "butcher",
+    "phonetic": "/ˈbʊtʃə/",
+    "meaning": "屠夫；屠杀",
+    "example": "Buy meat from the butcher. 从屠夫那里买肉。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "butter",
+    "phonetic": "/ˈbʌtə/",
+    "meaning": "黄油；涂黄油",
+    "example": "Spread butter on bread. 在面包上涂黄油。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "butterfly",
+    "phonetic": "/ˈbʌtəflaɪ/",
+    "meaning": "蝴蝶",
+    "example": "Butterflies are beautiful. 蝴蝶很漂亮。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "button",
+    "phonetic": "/ˈbʌtən/",
+    "meaning": "按钮；纽扣",
+    "example": "Press the button. 按按钮。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "buy",
+    "phonetic": "/baɪ/",
+    "meaning": "购买；买",
+    "example": "I want to buy this. 我想买这个。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "buzz",
+    "phonetic": "/bʌz/",
+    "meaning": "嗡嗡声；嘈杂声",
+    "example": "Bees buzz. 蜜蜂嗡嗡叫。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "by",
+    "phonetic": "/baɪ/",
+    "meaning": "通过；被",
+    "example": "By the way",
+    "difficulty": 1,
+    "category": "1",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "bypass",
+    "phonetic": "/ˈbaɪpɑːs/",
+    "meaning": "旁路；绕过",
+    "example": "Take the bypass. 走旁路。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cab",
+    "phonetic": "/kæb/",
+    "meaning": "出租车；驾驶室",
+    "example": "Take a cab. 坐出租车。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cabbage",
+    "phonetic": "/ˈkæbɪdʒ/",
+    "meaning": "卷心菜",
+    "example": "I don't like cabbage. 我不喜欢卷心菜。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cabin",
+    "phonetic": "/ˈkæbɪn/",
+    "meaning": "小屋；客舱",
+    "example": "We stayed in a log cabin. 我们住在小木屋里。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cabinet",
+    "phonetic": "/ˈkæbɪnɪt/",
+    "meaning": "内阁；橱柜",
+    "example": "Put it in the cabinet. 把它放在橱柜里。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cable",
+    "phonetic": "/ˈkeɪbəl/",
+    "meaning": "电缆；电报",
+    "example": "Connect the cable. 连接电缆。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cafe",
+    "phonetic": "/ˈkæfeɪ/",
+    "meaning": "咖啡馆；小餐厅",
+    "example": "Let's meet at the cafe. 让我们在咖啡馆见面。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cage",
+    "phonetic": "/keɪdʒ/",
+    "meaning": "笼子；关入笼中",
+    "example": "The bird is in a cage. 鸟在笼子里。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cake",
+    "phonetic": "/keɪk/",
+    "meaning": "蛋糕；饼块",
+    "example": "A piece of cake. 一块蛋糕。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "calculate",
+    "phonetic": "/ˈkælkjuleɪt/",
+    "meaning": "计算；估计",
+    "example": "Calculate the total. 计算总数。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "calculation",
+    "phonetic": "/ˌkælkjuˈleɪʃən/",
+    "meaning": "计算；估计",
+    "example": "That was a wrong calculation. 那是错误的计算。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "calendar",
+    "phonetic": "/ˈkælɪndər/",
+    "meaning": "日历；历法",
+    "example": "Check the calendar. 查看日历。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "call",
+    "phonetic": "/kɔːl/",
+    "meaning": "呼叫；打电话",
+    "example": "Call me later. 稍后打电话给我。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "calm",
+    "phonetic": "/kɑːm/",
+    "meaning": "平静的；使平静",
+    "example": "Stay calm. 保持冷静。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "calorie",
+    "phonetic": "/ˈkæləri/",
+    "meaning": "卡路里",
+    "example": "Count your calories. 计算你的卡路里。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "camel",
+    "phonetic": "/ˈkæməl/",
+    "meaning": "骆驼",
+    "example": "Camels live in deserts. 骆驼生活在沙漠里。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "camera",
+    "phonetic": "/ˈkæmərə/",
+    "meaning": "照相机；摄像机",
+    "example": "Take a picture with the camera. 用照相机拍照。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "camp",
+    "phonetic": "/kæmp/",
+    "meaning": "营地；露营",
+    "example": "Let's go camping. 让我们去露营。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "campaign",
+    "phonetic": "/kæmˈpeɪn/",
+    "meaning": "运动；战役",
+    "example": "They launched a campaign. 他们发起了一场运动。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "campus",
+    "phonetic": "/ˈkæmpəs/",
+    "meaning": "校园；校区",
+    "example": "He lives on campus. 他住在校园里。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "can",
+    "phonetic": "/kæn/",
+    "meaning": "能；罐头",
+    "example": "Can you help me? 你能帮我吗？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "canal",
+    "phonetic": "/kəˈnæl/",
+    "meaning": "运河；沟渠",
+    "example": "The Panama Canal. 巴拿马运河。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cancel",
+    "phonetic": "/ˈkænsəl/",
+    "meaning": "取消；删除",
+    "example": "Cancel the meeting. 取消会议。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cancer",
+    "phonetic": "/ˈkænsə/",
+    "meaning": "癌症；肿瘤",
+    "example": "He died of cancer. 他死于癌症。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "candidate",
+    "phonetic": "/ˈkændɪdeɪt/",
+    "meaning": "候选人；申请者",
+    "example": "He is a candidate for the job. 他是这份工作的候选人。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "candle",
+    "phonetic": "/ˈkændl/",
+    "meaning": "蜡烛；烛光",
+    "example": "Light the candle. 点燃蜡烛。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "candy",
+    "phonetic": "/ˈkændi/",
+    "meaning": "糖果",
+    "example": "I love candy. 我喜欢糖果。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cane",
+    "phonetic": "/keɪn/",
+    "meaning": "手杖；茎",
+    "example": "He walks with a cane. 他拄着拐杖走路。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cannon",
+    "phonetic": "/ˈkænən/",
+    "meaning": "大炮；加农炮",
+    "example": "The cannon fired. 大炮开火了。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "canoe",
+    "phonetic": "/kəˈnuː/",
+    "meaning": "独木舟；划独木舟",
+    "example": "We went canoeing. 我们去划独木舟了。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "canteen",
+    "phonetic": "/kænˈtiːn/",
+    "meaning": "食堂；水壶",
+    "example": "Eat at the canteen. 在食堂吃饭。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "canvas",
+    "phonetic": "/ˈkænvəs/",
+    "meaning": "帆布；画布",
+    "example": "Paint on canvas. 在画布上绘画。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cap",
+    "phonetic": "/kæp/",
+    "meaning": "帽子；盖子",
+    "example": "Put on your cap. 戴上你的帽子。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "capable",
+    "phonetic": "/ˈkeɪpəbəl/",
+    "meaning": "有能力的；能干的",
+    "example": "She is capable of anything. 她什么都能做。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "capacity",
+    "phonetic": "/kəˈpæsɪti/",
+    "meaning": "能力；容量",
+    "example": "The capacity is 100 people. 容量是100人。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cape",
+    "phonetic": "/keɪp/",
+    "meaning": "斗篷；海角",
+    "example": "He wore a cape. 他披着斗篷。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "capital",
+    "phonetic": "/ˈkæpɪtəl/",
+    "meaning": "首都；资本",
+    "example": "Beijing is the capital. 北京是首都。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "captain",
+    "phonetic": "/ˈkæptɪn/",
+    "meaning": "队长；船长",
+    "example": "He is the captain. 他是队长。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "capture",
+    "phonetic": "/ˈkæptʃə/",
+    "meaning": "捕获；俘虏",
+    "example": "They captured the enemy. 他们俘虏了敌人。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "car",
+    "phonetic": "/kɑː/",
+    "meaning": "汽车；轿车",
+    "example": "I drive a car. 我开汽车。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "carbon",
+    "phonetic": "/ˈkɑːbən/",
+    "meaning": "碳",
+    "example": "Carbon dioxide is a gas. 二氧化碳是一种气体。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "card",
+    "phonetic": "/kɑːd/",
+    "meaning": "卡片；纸牌",
+    "example": "Show me your card. 出示你的卡片。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "care",
+    "phonetic": "/keə/",
+    "meaning": "关心；照顾",
+    "example": "Take care of yourself. 照顾好你自己。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "career",
+    "phonetic": "/kəˈrɪər/",
+    "meaning": "职业；事业",
+    "example": "He has a successful career. 他事业成功。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "careful",
+    "phonetic": "/ˈkeəfəl/",
+    "meaning": "仔细的；小心的",
+    "example": "Be careful. 小心点。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "careless",
+    "phonetic": "/ˈkeələs/",
+    "meaning": "粗心的；疏忽的",
+    "example": "Don't be careless. 不要粗心。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cargo",
+    "phonetic": "/ˈkɑːɡəʊ/",
+    "meaning": "货物；船货",
+    "example": "The ship carried cargo. 船运载货物。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "carpenter",
+    "phonetic": "/ˈkɑːpɪntə/",
+    "meaning": "木匠；木工",
+    "example": "He is a carpenter. 他是木匠。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "carpet",
+    "phonetic": "/ˈkɑːpɪt/",
+    "meaning": "地毯；覆盖",
+    "example": "The floor is covered with carpet. 地板上铺着地毯。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "carrot",
+    "phonetic": "/ˈkærət/",
+    "meaning": "胡萝卜",
+    "example": "Rabbits love carrots. 兔子喜欢胡萝卜。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "carry",
+    "phonetic": "/ˈkæri/",
+    "meaning": "携带；搬运",
+    "example": "Carry this bag. 拿这个包。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cart",
+    "phonetic": "/kɑːt/",
+    "meaning": "手推车；大车",
+    "example": "Push the cart. 推手推车。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cartoon",
+    "phonetic": "/kɑːˈtuːn/",
+    "meaning": "卡通片；漫画",
+    "example": "Children love cartoons. 孩子们喜欢卡通片。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "case",
+    "phonetic": "/keɪs/",
+    "meaning": "情况；案例",
+    "example": "That's not the case. 情况并非如此。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cash",
+    "phonetic": "/kæʃ/",
+    "meaning": "现金；兑现",
+    "example": "Pay in cash. 用现金支付。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cassette",
+    "phonetic": "/kəˈset/",
+    "meaning": "盒式磁带",
+    "example": "This is an old cassette. 这是一盘旧磁带。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cast",
+    "phonetic": "/kɑːst/",
+    "meaning": "投掷；铸造",
+    "example": "He cast a spell. 他施了一个咒语。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "castle",
+    "phonetic": "/ˈkɑːsl/",
+    "meaning": "城堡；堡垒",
+    "example": "We visited the castle. 我们参观了城堡。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "casual",
+    "phonetic": "/ˈkæʒuəl/",
+    "meaning": "随便的；偶然的",
+    "example": "That was a casual meeting. 那是一次偶然的相遇。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cat",
+    "phonetic": "/kæt/",
+    "meaning": "猫；猫科动物",
+    "example": "I have a cat. 我有一只猫。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "catalog",
+    "phonetic": "/ˈkætəlɒɡ/",
+    "meaning": "目录；编目",
+    "example": "Check the catalog. 查看目录。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "catch",
+    "phonetic": "/kætʃ/",
+    "meaning": "抓住；赶上",
+    "example": "Catch the ball. 接住球。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "category",
+    "phonetic": "/ˈkætɪɡəri/",
+    "meaning": "种类；类别",
+    "example": "This belongs to a different category. 这属于不同的类别。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cater",
+    "phonetic": "/ˈkeɪtə/",
+    "meaning": "满足需要；提供饮食",
+    "example": "The restaurant caters to tourists. 这家餐馆迎合游客。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cathedral",
+    "phonetic": "/kəˈθiːdrəl/",
+    "meaning": "大教堂",
+    "example": "We visited the cathedral. 我们参观了大教堂。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cattle",
+    "phonetic": "/ˈkætl/",
+    "meaning": "牛；家畜",
+    "example": "They raise cattle. 他们养牛。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cause",
+    "phonetic": "/kɔːz/",
+    "meaning": "原因；导致",
+    "example": "What caused this? 是什么导致了这个？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "caution",
+    "phonetic": "/ˈkɔːʃən/",
+    "meaning": "小心；警告",
+    "example": "Exercise caution. 小心行事。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cautious",
+    "phonetic": "/ˈkɔːʃəs/",
+    "meaning": "谨慎的；小心的",
+    "example": "Be cautious. 要谨慎。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cave",
+    "phonetic": "/keɪv/",
+    "meaning": "洞穴；山洞",
+    "example": "Bats live in caves. 蝙蝠生活在洞穴里。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cease",
+    "phonetic": "/siːs/",
+    "meaning": "停止；终止",
+    "example": "They ceased fighting. 他们停止了战斗。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "ceiling",
+    "phonetic": "/ˈsiːlɪŋ/",
+    "meaning": "天花板；上限",
+    "example": "The ceiling is high. 天花板很高。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "celebrate",
+    "phonetic": "/ˈselɪbreɪt/",
+    "meaning": "庆祝；庆贺",
+    "example": "Let's celebrate! 让我们庆祝吧！",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "celebration",
+    "phonetic": "/ˌselɪˈbreɪʃən/",
+    "meaning": "庆祝；庆典",
+    "example": "That was a great celebration. 那是一次很棒的庆祝活动。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "celebrity",
+    "phonetic": "/səˈlebrɪti/",
+    "meaning": "名人；名声",
+    "example": "He is a celebrity. 他是名人。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cell",
+    "phonetic": "/sel/",
+    "meaning": "细胞；牢房",
+    "example": "All living things are made of cells. 所有生物都由细胞组成。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cellar",
+    "phonetic": "/ˈselə/",
+    "meaning": "地窖；地下室",
+    "example": "Store wine in the cellar. 把酒储存在地窖里。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cement",
+    "phonetic": "/sɪˈment/",
+    "meaning": "水泥；结合剂",
+    "example": "They used cement. 他们使用了水泥。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cemetery",
+    "phonetic": "/ˈsemɪtri/",
+    "meaning": "墓地；公墓",
+    "example": "He was buried in the cemetery. 他被安葬在公墓里。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cent",
+    "phonetic": "/sent/",
+    "meaning": "分；分币",
+    "example": "It costs 50 cents. 它值50美分。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "center",
+    "phonetic": "/ˈsentə/",
+    "meaning": "中心；中央",
+    "example": "The center of the room. 房间的中央。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "centigrade",
+    "phonetic": "/ˈsentɪɡreɪd/",
+    "meaning": "摄氏的；摄氏度",
+    "example": "The temperature is 20 degrees centigrade. 温度是20摄氏度。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "centimeter",
+    "phonetic": "/ˈsentɪmiːtə/",
+    "meaning": "厘米；公分",
+    "example": "It's 10 centimeters long. 它长10厘米。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "central",
+    "phonetic": "/ˈsentrəl/",
+    "meaning": "中心的；中央的",
+    "example": "This is the central station. 这是中央车站。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "centre",
+    "phonetic": "/ˈsentə/",
+    "meaning": "中心；中央",
+    "example": "She works in the centre of the city. 她在市中心工作。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "chaos",
+    "phonetic": "/ˈkeɪɒs/",
+    "meaning": "混乱；紊乱",
+    "example": "The room was in chaos. 房间一片混乱。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "chorus",
+    "phonetic": "/ˈkɔːrəs/",
+    "meaning": "合唱；齐声",
+    "example": "They sang in chorus. 他们齐声歌唱。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "chronic",
+    "phonetic": "/ˈkrɒnɪk/",
+    "meaning": "慢性的；长期的",
+    "example": "He suffers from chronic pain. 他患有慢性疼痛。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "circulation",
+    "phonetic": "/ˌsɜːkjuˈleɪʃən/",
+    "meaning": "循环；流通",
+    "example": "Exercise improves blood circulation. 运动促进血液循环。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "circumstance",
+    "phonetic": "/ˈsɜːkəmstəns/",
+    "meaning": "情况；环境",
+    "example": "Under no circumstances should you quit. 无论如何你都不应该放弃。",
+    "difficulty": 2,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cite",
+    "phonetic": "/saɪt/",
+    "meaning": "引用；引证",
+    "example": "He cited many examples in his speech. 他在演讲中引用了许多例子。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "civilian",
+    "phonetic": "/sɪˈvɪljən/",
+    "meaning": "平民的；平民",
+    "example": "The attack injured many civilians. 这次袭击使许多平民受伤。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "clamp",
+    "phonetic": "/klæmp/",
+    "meaning": "夹紧；夹子",
+    "example": "Clamp the two pieces together. 把这两块夹紧。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "clarity",
+    "phonetic": "/ˈklærəti/",
+    "meaning": "清晰；清楚",
+    "example": "She spoke with clarity and precision. 她说话清晰准确。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "clash",
+    "phonetic": "/klæʃ/",
+    "meaning": "冲突；碰撞",
+    "example": "The two armies clashed at dawn. 两军在拂晓时交战。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "clasp",
+    "phonetic": "/klɑːsp/",
+    "meaning": "扣紧；紧握",
+    "example": "She clasped her hands in prayer. 她双手紧握祈祷。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "clearance",
+    "phonetic": "/ˈklɪərəns/",
+    "meaning": "清除；间隙",
+    "example": "We need clearance from management. 我们需要管理层的许可。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "climax",
+    "phonetic": "/ˈklaɪmæks/",
+    "meaning": "高潮；顶点",
+    "example": "The movie reached its climax. 电影达到了高潮。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cling",
+    "phonetic": "/klɪŋ/",
+    "meaning": "紧贴；坚持",
+    "example": "She clung to her beliefs. 她坚持自己的信念。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "clip",
+    "phonetic": "/klɪp/",
+    "meaning": "剪辑；夹子",
+    "example": "Clip the papers together. 把文件夹在一起。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "clockwise",
+    "phonetic": "/ˈklɒkwaɪz/",
+    "meaning": "顺时针方向的",
+    "example": "Turn the knob clockwise. 顺时针转动旋钮。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "clone",
+    "phonetic": "/kləʊn/",
+    "meaning": "克隆；复制",
+    "example": "Scientists cloned a sheep. 科学家克隆了一只羊。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "closet",
+    "phonetic": "/ˈklɒzɪt/",
+    "meaning": "壁橱；密室",
+    "example": "Put your coat in the closet. 把你的外套放在壁橱里。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cluster",
+    "phonetic": "/ˈklʌstə/",
+    "meaning": "群；簇",
+    "example": "A cluster of stars appeared. 一群星星出现了。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "clutch",
+    "phonetic": "/klʌtʃ/",
+    "meaning": "抓住；离合器",
+    "example": "She clutched the bag tightly. 她紧紧抓住包。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "coherent",
+    "phonetic": "/kəʊˈhɪərənt/",
+    "meaning": "连贯的；一致的",
+    "example": "His argument was coherent. 他的论点是连贯的。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "coincide",
+    "phonetic": "/ˌkəʊɪnˈsaɪd/",
+    "meaning": "一致；巧合",
+    "example": "Our views coincide on this issue. 在这个问题上我们的观点一致。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "collaboration",
+    "phonetic": "/kəˌlæbəˈreɪʃən/",
+    "meaning": "合作；协作",
+    "example": "The project requires collaboration. 这个项目需要合作。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "collide",
+    "phonetic": "/kəˈlaɪd/",
+    "meaning": "碰撞；冲突",
+    "example": "The two cars collided. 两辆车相撞了。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "colonial",
+    "phonetic": "/kəˈləʊniəl/",
+    "meaning": "殖民的；殖民地的",
+    "example": "This is a colonial-style building. 这是一座殖民风格的建筑。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "combat",
+    "phonetic": "/ˈkɒmbæt/",
+    "meaning": "战斗；斗争",
+    "example": "We must combat pollution. 我们必须与污染作斗争。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "comedy",
+    "phonetic": "/ˈkɒmədi/",
+    "meaning": "喜剧；喜剧性",
+    "example": "I prefer comedy to tragedy. 比起悲剧，我更喜欢喜剧。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "comic",
+    "phonetic": "/ˈkɒmɪk/",
+    "meaning": "喜剧的；滑稽的",
+    "example": "That was a comic performance. 那是一场滑稽表演。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "commemorate",
+    "phonetic": "/kəˈmeməreɪt/",
+    "meaning": "纪念；庆祝",
+    "example": "We commemorate this day every year. 我们每年纪念这一天。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "commence",
+    "phonetic": "/kəˈmens/",
+    "meaning": "开始；着手",
+    "example": "The ceremony will commence at 10. 仪式将于10点开始。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "commend",
+    "phonetic": "/kəˈmend/",
+    "meaning": "称赞；推荐",
+    "example": "The teacher commended his work. 老师称赞了他的工作。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "commentary",
+    "phonetic": "/ˈkɒməntəri/",
+    "meaning": "评论；解说",
+    "example": "He provided commentary on the game. 他为比赛提供解说。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "commerce",
+    "phonetic": "/ˈkɒmɜːs/",
+    "meaning": "商业；贸易",
+    "example": "International commerce is important. 国际贸易很重要。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "commission",
+    "phonetic": "/kəˈmɪʃən/",
+    "meaning": "委员会；佣金",
+    "example": "He works on commission. 他按佣金工作。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "commitment",
+    "phonetic": "/kəˈmɪtmənt/",
+    "meaning": "承诺；义务",
+    "example": "He made a commitment to help. 他承诺要帮忙。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "commodity",
+    "phonetic": "/kəˈmɒdəti/",
+    "meaning": "商品；物品",
+    "example": "Wheat is an important commodity. 小麦是一种重要商品。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "commonplace",
+    "phonetic": "/ˈkɒmənpleɪs/",
+    "meaning": "平凡的；普通的",
+    "example": "Computers are now commonplace. 电脑现在很普遍。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "commonwealth",
+    "phonetic": "/ˈkɒmənwelθ/",
+    "meaning": "联邦；共同体",
+    "example": "The Commonwealth of Nations. 英联邦。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "commute",
+    "phonetic": "/kəˈmjuːt/",
+    "meaning": "通勤；上下班",
+    "example": "He commutes to work by train. 他坐火车上下班。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compact",
+    "phonetic": "/ˈkɒmpækt/",
+    "meaning": "紧凑的；简洁的",
+    "example": "This is a compact design. 这是一个紧凑的设计。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "comparable",
+    "phonetic": "/ˈkɒmpərəbəl/",
+    "meaning": "可比较的；相当的",
+    "example": "The two products are comparable. 这两种产品是可比较的。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compartment",
+    "phonetic": "/kəmˈpɑːtmənt/",
+    "meaning": "隔间；车厢",
+    "example": "Put your luggage in the compartment. 把你的行李放在隔间里。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compass",
+    "phonetic": "/ˈkʌmpəs/",
+    "meaning": "指南针；罗盘",
+    "example": "Use a compass to find direction. 用指南针找方向。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compassion",
+    "phonetic": "/kəmˈpæʃən/",
+    "meaning": "同情；怜悯",
+    "example": "She showed great compassion. 她表现出极大的同情。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compatible",
+    "phonetic": "/kəmˈpætəbəl/",
+    "meaning": "兼容的；合得来的",
+    "example": "Are these systems compatible? 这些系统兼容吗？",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compel",
+    "phonetic": "/kəmˈpel/",
+    "meaning": "强迫；迫使",
+    "example": "He was compelled to resign. 他被迫辞职。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compensate",
+    "phonetic": "/ˈkɒmpənseɪt/",
+    "meaning": "补偿；赔偿",
+    "example": "The company will compensate you. 公司会赔偿你。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "competence",
+    "phonetic": "/ˈkɒmpɪtəns/",
+    "meaning": "能力；胜任",
+    "example": "She has the competence for the job. 她有能力胜任这份工作。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "competitive",
+    "phonetic": "/kəmˈpetətɪv/",
+    "meaning": "竞争的；有竞争力的",
+    "example": "This is a competitive market. 这是一个竞争激烈的市场。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compile",
+    "phonetic": "/kəmˈpaɪl/",
+    "meaning": "编译；汇编",
+    "example": "He compiled a list of names. 他汇编了一份名单。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "complement",
+    "phonetic": "/ˈkɒmplɪmənt/",
+    "meaning": "补充；补足物",
+    "example": "This wine complements the meal. 这种酒配这顿饭很合适。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "complexion",
+    "phonetic": "/kəmˈplekʃən/",
+    "meaning": "面色；局面",
+    "example": "She has a beautiful complexion. 她面色很好。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "complication",
+    "phonetic": "/ˌkɒmplɪˈkeɪʃən/",
+    "meaning": "并发症；复杂情况",
+    "example": "There were complications during the surgery. 手术期间出现了并发症。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compliment",
+    "phonetic": "/ˈkɒmplɪmənt/",
+    "meaning": "赞美；恭维",
+    "example": "She received many compliments. 她收到了许多赞美。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "comply",
+    "phonetic": "/kəmˈplaɪ/",
+    "meaning": "遵守；顺从",
+    "example": "You must comply with the rules. 你必须遵守规则。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "composite",
+    "phonetic": "/ˈkɒmpəzɪt/",
+    "meaning": "合成的；复合材料",
+    "example": "This is a composite material. 这是一种复合材料。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "composition",
+    "phonetic": "/ˌkɒmpəˈzɪʃən/",
+    "meaning": "作文；组成",
+    "example": "This is a beautiful musical composition. 这是一首优美的乐曲。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compound",
+    "phonetic": "/ˈkɒmpaʊnd/",
+    "meaning": "化合物；复合的",
+    "example": "Water is a compound of hydrogen and oxygen. 水是氢和氧的化合物。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "comprehend",
+    "phonetic": "/ˌkɒmprɪˈhend/",
+    "meaning": "理解；领会",
+    "example": "She didn't comprehend the instructions. 她没有理解说明。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "comprehensive",
+    "phonetic": "/ˌkɒmprɪˈhensɪv/",
+    "meaning": "全面的；综合的",
+    "example": "This is a comprehensive report. 这是一份全面的报告。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compress",
+    "phonetic": "/kəmˈpres/",
+    "meaning": "压缩；压紧",
+    "example": "Compress the files to save space. 压缩文件以节省空间。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "comprise",
+    "phonetic": "/kəmˈpraɪz/",
+    "meaning": "包含；由...组成",
+    "example": "The committee comprises five members. 委员会由五名成员组成。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compromise",
+    "phonetic": "/ˈkɒmprəmaɪz/",
+    "meaning": "妥协；折中",
+    "example": "They reached a compromise. 他们达成了妥协。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compulsory",
+    "phonetic": "/kəmˈpʌlsəri/",
+    "meaning": "强制的；义务的",
+    "example": "Education is compulsory for children. 儿童教育是强制性的。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "compute",
+    "phonetic": "/kəmˈpjuːt/",
+    "meaning": "计算；估算",
+    "example": "Compute the total cost. 计算总成本。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conceal",
+    "phonetic": "/kənˈsiːl/",
+    "meaning": "隐藏；隐瞒",
+    "example": "He concealed his true feelings. 他隐藏了自己的真实感情。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "concede",
+    "phonetic": "/kənˈsiːd/",
+    "meaning": "承认；让步",
+    "example": "He conceded defeat. 他承认失败。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conceive",
+    "phonetic": "/kənˈsiːv/",
+    "meaning": "构思；怀孕",
+    "example": "She conceived a new plan. 她构思了一个新计划。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "concentrate",
+    "phonetic": "/ˈkɒnsəntreɪt/",
+    "meaning": "集中；浓缩",
+    "example": "Concentrate on your work. 专注于你的工作。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conception",
+    "phonetic": "/kənˈsepʃən/",
+    "meaning": "概念；构想",
+    "example": "That's an interesting conception. 那是一个有趣的构想。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "concern",
+    "phonetic": "/kənˈsɜːn/",
+    "meaning": "关心；涉及",
+    "example": "She showed concern for his health. 她关心他的健康。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "concerning",
+    "phonetic": "/kənˈsɜːnɪŋ/",
+    "meaning": "关于；涉及",
+    "example": "Concerning your request",
+    "difficulty": 1,
+    "category": "3",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "concession",
+    "phonetic": "/kənˈseʃən/",
+    "meaning": "让步；特许权",
+    "example": "They made a concession to us. 他们对我们做出了让步。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "concise",
+    "phonetic": "/kənˈsaɪs/",
+    "meaning": "简洁的；简明的",
+    "example": "Please be concise in your report. 请在报告中简洁明了。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conclude",
+    "phonetic": "/kənˈkluːd/",
+    "meaning": "结束；得出结论",
+    "example": "What do you conclude from this? 你从中得出什么结论？",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conclusion",
+    "phonetic": "/kənˈkluːʒən/",
+    "meaning": "结论；结尾",
+    "example": "In conclusion",
+    "difficulty": 1,
+    "category": "3",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "concrete",
+    "phonetic": "/ˈkɒŋkriːt/",
+    "meaning": "具体的；混凝土",
+    "example": "We need concrete evidence. 我们需要具体证据。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "condemn",
+    "phonetic": "/kənˈdem/",
+    "meaning": "谴责；判刑",
+    "example": "They condemned his actions. 他们谴责了他的行为。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "condense",
+    "phonetic": "/kənˈdens/",
+    "meaning": "浓缩；压缩",
+    "example": "Condense the soup by boiling. 煮沸浓缩汤。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "condition",
+    "phonetic": "/kənˈdɪʃən/",
+    "meaning": "条件；状况",
+    "example": "The house is in good condition. 房子状况良好。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conduct",
+    "phonetic": "/kənˈdʌkt/",
+    "meaning": "行为；管理",
+    "example": "She conducted herself well. 她表现得很好。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conductor",
+    "phonetic": "/kənˈdʌktə/",
+    "meaning": "导体；指挥",
+    "example": "Copper is a good conductor. 铜是良导体。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "confer",
+    "phonetic": "/kənˈfɜː/",
+    "meaning": "授予；商议",
+    "example": "They conferred with each other. 他们互相商议。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conference",
+    "phonetic": "/ˈkɒnfərəns/",
+    "meaning": "会议；讨论会",
+    "example": "The conference will be held next week. 会议将于下周举行。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "confess",
+    "phonetic": "/kənˈfes/",
+    "meaning": "承认；坦白",
+    "example": "He confessed his crime. 他承认了自己的罪行。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "confidence",
+    "phonetic": "/ˈkɒnfɪdəns/",
+    "meaning": "信心；信任",
+    "example": "She has confidence in her abilities. 她对自己的能力有信心。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "confident",
+    "phonetic": "/ˈkɒnfɪdənt/",
+    "meaning": "自信的；确信的",
+    "example": "He is confident of success. 他确信会成功。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "confidential",
+    "phonetic": "/ˌkɒnfɪˈdenʃəl/",
+    "meaning": "机密的；保密的",
+    "example": "This is confidential information. 这是机密信息。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "confine",
+    "phonetic": "/kənˈfaɪn/",
+    "meaning": "限制；禁闭",
+    "example": "Confine your remarks to the topic. 把你的话限制在主题上。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "confirm",
+    "phonetic": "/kənˈfɜːm/",
+    "meaning": "确认；证实",
+    "example": "Please confirm your attendance. 请确认你的出席。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conflict",
+    "phonetic": "/ˈkɒnflɪkt/",
+    "meaning": "冲突；矛盾",
+    "example": "There was a conflict between them. 他们之间有冲突。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conform",
+    "phonetic": "/kənˈfɔːm/",
+    "meaning": "符合；遵守",
+    "example": "You must conform to the rules. 你必须遵守规则。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "confront",
+    "phonetic": "/kənˈfrʌnt/",
+    "meaning": "面对；遭遇",
+    "example": "We must confront our fears. 我们必须面对我们的恐惧。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "confuse",
+    "phonetic": "/kənˈfjuːz/",
+    "meaning": "使困惑；混淆",
+    "example": "Don't confuse me with facts. 不要用事实来迷惑我。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "confusion",
+    "phonetic": "/kənˈfjuːʒən/",
+    "meaning": "混乱；困惑",
+    "example": "There was confusion in the crowd. 人群中一片混乱。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "congratulate",
+    "phonetic": "/kənˈɡrætjʊleɪt/",
+    "meaning": "祝贺；恭喜",
+    "example": "I congratulate you on your success. 我祝贺你的成功。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "congratulation",
+    "phonetic": "/kənˌɡrætjʊˈleɪʃən/",
+    "meaning": "祝贺；恭喜",
+    "example": "Congratulations on your new job! 恭喜你的新工作！",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "congress",
+    "phonetic": "/ˈkɒŋɡres/",
+    "meaning": "国会；代表大会",
+    "example": "The Congress meets annually. 国会每年召开一次。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conjunction",
+    "phonetic": "/kənˈdʒʌŋkʃən/",
+    "meaning": "连词；结合",
+    "example": "'And' is a conjunction. \"And\"是一个连词。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "connect",
+    "phonetic": "/kəˈnekt/",
+    "meaning": "连接；联系",
+    "example": "Connect the two wires. 连接这两根电线。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "connection",
+    "phonetic": "/kəˈnekʃən/",
+    "meaning": "连接；关系",
+    "example": "There is a connection between them. 他们之间有联系。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conquer",
+    "phonetic": "/ˈkɒŋkə/",
+    "meaning": "征服；克服",
+    "example": "They conquered the enemy. 他们征服了敌人。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conquest",
+    "phonetic": "/ˈkɒŋkwest/",
+    "meaning": "征服；战利品",
+    "example": "The conquest took many years. 征服花了很多年。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conscience",
+    "phonetic": "/ˈkɒnʃəns/",
+    "meaning": "良心；道德心",
+    "example": "Let your conscience be your guide. 让你的良心成为你的向导。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conscious",
+    "phonetic": "/ˈkɒnʃəs/",
+    "meaning": "有意识的；意识到的",
+    "example": "She was conscious of being watched. 她意识到被人监视。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "consent",
+    "phonetic": "/kənˈsent/",
+    "meaning": "同意；赞成",
+    "example": "He gave his consent to the plan. 他同意了这个计划。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "consequence",
+    "phonetic": "/ˈkɒnsɪkwəns/",
+    "meaning": "结果；后果",
+    "example": "Every action has a consequence. 每个行动都有后果。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "consequently",
+    "phonetic": "/ˈkɒnsɪkwəntli/",
+    "meaning": "因此；所以",
+    "example": "She was late; consequently",
+    "difficulty": 1,
+    "category": "3",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conservation",
+    "phonetic": "/ˌkɒnsəˈveɪʃən/",
+    "meaning": "保护；保存",
+    "example": "Conservation of energy is important. 节约能源很重要。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conservative",
+    "phonetic": "/kənˈsɜːvətɪv/",
+    "meaning": "保守的；保守派",
+    "example": "He has conservative views. 他有保守的观点。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "consider",
+    "phonetic": "/kənˈsɪdə/",
+    "meaning": "考虑；认为",
+    "example": "Consider all the options. 考虑所有的选择。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "considerable",
+    "phonetic": "/kənˈsɪdərəbəl/",
+    "meaning": "相当大的；重要的",
+    "example": "There was considerable damage. 损失相当大。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "considerate",
+    "phonetic": "/kənˈsɪdərət/",
+    "meaning": "体贴的；考虑周到的",
+    "example": "He is always considerate of others. 他总是体贴他人。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "consideration",
+    "phonetic": "/kənˌsɪdəˈreɪʃən/",
+    "meaning": "考虑；关心",
+    "example": "Take everything into consideration. 把一切都考虑进去。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "consist",
+    "phonetic": "/kənˈsɪst/",
+    "meaning": "由...组成；在于",
+    "example": "The committee consists of ten members. 委员会由十名成员组成。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "consistent",
+    "phonetic": "/kənˈsɪstənt/",
+    "meaning": "一致的；始终如一的",
+    "example": "His behavior is consistent with his words. 他的言行一致。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "consolidate",
+    "phonetic": "/kənˈsɒlɪdeɪt/",
+    "meaning": "巩固；加强",
+    "example": "He consolidated his position. 他巩固了自己的地位。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conspicuous",
+    "phonetic": "/kənˈspɪkjuəs/",
+    "meaning": "显著的；显眼的",
+    "example": "She was conspicuous in her red dress. 她穿着红色连衣裙，很显眼。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "constant",
+    "phonetic": "/ˈkɒnstənt/",
+    "meaning": "不断的；恒定的",
+    "example": "He is in constant pain. 他一直处于痛苦之中。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "constituent",
+    "phonetic": "/kənˈstɪtjuənt/",
+    "meaning": "组成的；成分",
+    "example": "Sugar is a constituent of candy. 糖是糖果的成分。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "constitute",
+    "phonetic": "/ˈkɒnstɪtjuːt/",
+    "meaning": "构成；组成",
+    "example": "Twelve months constitute a year. 十二个月构成一年。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "constitution",
+    "phonetic": "/ˌkɒnstɪˈtjuːʃən/",
+    "meaning": "宪法；构成",
+    "example": "The constitution guarantees our rights. 宪法保障我们的权利。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "constrain",
+    "phonetic": "/kənˈstreɪn/",
+    "meaning": "强迫；限制",
+    "example": "He was constrained by circumstances. 他受环境所限。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "construct",
+    "phonetic": "/kənˈstrʌkt/",
+    "meaning": "建造；构造",
+    "example": "They constructed a new building. 他们建造了一座新建筑。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "construction",
+    "phonetic": "/kənˈstrʌkʃən/",
+    "meaning": "建设；建筑",
+    "example": "The construction took two years. 建设花了两年时间。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "consult",
+    "phonetic": "/kənˈsʌlt/",
+    "meaning": "咨询；请教",
+    "example": "Consult a lawyer for advice. 咨询律师寻求建议。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "consultant",
+    "phonetic": "/kənˈsʌltənt/",
+    "meaning": "顾问；咨询者",
+    "example": "He works as a management consultant. 他是一名管理顾问。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "consume",
+    "phonetic": "/kənˈsjuːm/",
+    "meaning": "消耗；消费",
+    "example": "He consumes a lot of coffee. 他喝很多咖啡。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "consumption",
+    "phonetic": "/kənˈsʌmpʃən/",
+    "meaning": "消耗；消费",
+    "example": "Reduce energy consumption. 减少能源消耗。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contact",
+    "phonetic": "/ˈkɒntækt/",
+    "meaning": "接触；联系",
+    "example": "We lost contact with them. 我们与他们失去了联系。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contain",
+    "phonetic": "/kənˈteɪn/",
+    "meaning": "包含；容纳",
+    "example": "The box contains books. 盒子里装着书。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "container",
+    "phonetic": "/kənˈteɪnə/",
+    "meaning": "容器；集装箱",
+    "example": "Put it in a container. 把它放在容器里。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contaminate",
+    "phonetic": "/kənˈtæmɪneɪt/",
+    "meaning": "污染；弄脏",
+    "example": "The water was contaminated. 水被污染了。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contemplate",
+    "phonetic": "/ˈkɒntempleɪt/",
+    "meaning": "沉思；考虑",
+    "example": "He contemplated his future. 他沉思着自己的未来。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contemporary",
+    "phonetic": "/kənˈtempərəri/",
+    "meaning": "当代的；同时代的",
+    "example": "She likes contemporary art. 她喜欢当代艺术。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contempt",
+    "phonetic": "/kənˈtempt/",
+    "meaning": "轻视；蔑视",
+    "example": "He showed contempt for authority. 他蔑视权威。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contend",
+    "phonetic": "/kənˈtend/",
+    "meaning": "竞争；主张",
+    "example": "They contended for the prize. 他们争夺奖品。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "content",
+    "phonetic": "/ˈkɒntent/",
+    "meaning": "内容；满足",
+    "example": "The content of the book is interesting. 这本书的内容很有趣。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contest",
+    "phonetic": "/ˈkɒntest/",
+    "meaning": "竞赛；争论",
+    "example": "She entered a beauty contest. 她参加了选美比赛。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "context",
+    "phonetic": "/ˈkɒntekst/",
+    "meaning": "上下文；环境",
+    "example": "Consider it in context. 在上下文中考虑它。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "continent",
+    "phonetic": "/ˈkɒntɪnənt/",
+    "meaning": "大陆；洲",
+    "example": "Africa is a large continent. 非洲是一个大陆。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "continual",
+    "phonetic": "/kənˈtɪnjuəl/",
+    "meaning": "持续的；不断的",
+    "example": "There was continual rain. 雨不停地下。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "continue",
+    "phonetic": "/kənˈtɪnjuː/",
+    "meaning": "继续；延续",
+    "example": "Continue with your work. 继续你的工作。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "continuous",
+    "phonetic": "/kənˈtɪnjuəs/",
+    "meaning": "连续的；持续的",
+    "example": "There was continuous noise. 噪音持续不断。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contract",
+    "phonetic": "/ˈkɒntrækt/",
+    "meaning": "合同；收缩",
+    "example": "Sign the contract. 签署合同。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contradict",
+    "phonetic": "/ˌkɒntrəˈdɪkt/",
+    "meaning": "反驳；与...矛盾",
+    "example": "Don't contradict me. 不要反驳我。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contradiction",
+    "phonetic": "/ˌkɒntrəˈdɪkʃən/",
+    "meaning": "矛盾；否认",
+    "example": "There is a contradiction in his statement. 他的陈述中有矛盾。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contrary",
+    "phonetic": "/ˈkɒntrəri/",
+    "meaning": "相反的；反面",
+    "example": "On the contrary",
+    "difficulty": 1,
+    "category": "3",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contrast",
+    "phonetic": "/ˈkɒntrɑːst/",
+    "meaning": "对比；对照",
+    "example": "There is a sharp contrast between them. 他们之间有鲜明的对比。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contribute",
+    "phonetic": "/kənˈtrɪbjuːt/",
+    "meaning": "贡献；捐献",
+    "example": "He contributed to the project. 他为项目做出了贡献。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contribution",
+    "phonetic": "/ˌkɒntrɪˈbjuːʃən/",
+    "meaning": "贡献；捐款",
+    "example": "Thank you for your contribution. 谢谢你的贡献。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "contrive",
+    "phonetic": "/kənˈtraɪv/",
+    "meaning": "设计；发明",
+    "example": "He contrived a new machine. 他设计了一台新机器。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "control",
+    "phonetic": "/kənˈtrəʊl/",
+    "meaning": "控制；管理",
+    "example": "Take control of the situation. 控制局面。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "controversial",
+    "phonetic": "/ˌkɒntrəˈvɜːʃəl/",
+    "meaning": "有争议的",
+    "example": "This is a controversial topic. 这是一个有争议的话题。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "controversy",
+    "phonetic": "/ˈkɒntrəvɜːsi/",
+    "meaning": "争论；争议",
+    "example": "There was much controversy about it. 关于这件事有很多争议。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "convenience",
+    "phonetic": "/kənˈviːniəns/",
+    "meaning": "方便；便利",
+    "example": "For your convenience",
+    "difficulty": 1,
+    "category": "3",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "convenient",
+    "phonetic": "/kənˈviːniənt/",
+    "meaning": "方便的；便利的",
+    "example": "Is this time convenient for you? 这个时间对你方便吗？",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conventional",
+    "phonetic": "/kənˈvenʃənəl/",
+    "meaning": "传统的；惯例的",
+    "example": "She prefers conventional methods. 她更喜欢传统方法。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conversation",
+    "phonetic": "/ˌkɒnvəˈseɪʃən/",
+    "meaning": "对话；交谈",
+    "example": "We had a long conversation. 我们进行了长时间的交谈。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conversely",
+    "phonetic": "/ˈkɒnvɜːsli/",
+    "meaning": "相反地；反过来",
+    "example": "Conversely",
+    "difficulty": 1,
+    "category": "3",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conversion",
+    "phonetic": "/kənˈvɜːʃən/",
+    "meaning": "转换；转变",
+    "example": "The conversion took time. 转换花了时间。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "convert",
+    "phonetic": "/kənˈvɜːt/",
+    "meaning": "转换；改变信仰",
+    "example": "Convert the currency. 转换货币。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "convey",
+    "phonetic": "/kənˈveɪ/",
+    "meaning": "传达；运输",
+    "example": "Please convey my message to him. 请把我的消息传达给他。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "convict",
+    "phonetic": "/kənˈvɪkt/",
+    "meaning": "证明有罪；罪犯",
+    "example": "He was convicted of theft. 他被判盗窃罪。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "conviction",
+    "phonetic": "/kənˈvɪkʃən/",
+    "meaning": "定罪；信念",
+    "example": "She has strong convictions. 她有坚定的信念。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "convince",
+    "phonetic": "/kənˈvɪns/",
+    "meaning": "说服；使确信",
+    "example": "He convinced me of his innocence. 他使我相信他是无辜的。",
+    "difficulty": 3,
+    "category": "六级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cook",
+    "phonetic": "/kʊk/",
+    "meaning": "烹饪；厨师",
+    "example": "I can cook dinner. 我会做晚餐。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cookie",
+    "phonetic": "/ˈkʊki/",
+    "meaning": "小甜饼",
+    "example": "Would you like a cookie? 你想要块小甜饼吗？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cool",
+    "phonetic": "/kuːl/",
+    "meaning": "凉爽的；酷的",
+    "example": "It's cool today. 今天很凉爽。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cooperate",
+    "phonetic": "/kəʊˈɒpəreɪt/",
+    "meaning": "合作；协作",
+    "example": "We should cooperate on this project. 我们应该在这个项目上合作。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cooperation",
+    "phonetic": "/kəʊˌɒpəˈreɪʃən/",
+    "meaning": "合作；协作",
+    "example": "Thank you for your cooperation. 谢谢你的合作。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "coordinate",
+    "phonetic": "/kəʊˈɔːdɪneɪt/",
+    "meaning": "协调；调整",
+    "example": "We need to coordinate our efforts. 我们需要协调我们的努力。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cope",
+    "phonetic": "/kəʊp/",
+    "meaning": "应付；处理",
+    "example": "She can't cope with the stress. 她无法应付压力。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "copper",
+    "phonetic": "/ˈkɒpə/",
+    "meaning": "铜；铜币",
+    "example": "Copper is a metal. 铜是一种金属。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "copy",
+    "phonetic": "/ˈkɒpi/",
+    "meaning": "复制；副本",
+    "example": "Make a copy of this document. 复制这份文件。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "copyright",
+    "phonetic": "/ˈkɒpiraɪt/",
+    "meaning": "版权；著作权",
+    "example": "This material is protected by copyright. 这种材料受版权保护。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cord",
+    "phonetic": "/kɔːd/",
+    "meaning": "细绳；电线",
+    "example": "Use a cord to tie it. 用绳子把它绑起来。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "core",
+    "phonetic": "/kɔː/",
+    "meaning": "核心；果核",
+    "example": "The core of the problem is money. 问题的核心是钱。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "corn",
+    "phonetic": "/kɔːn/",
+    "meaning": "玉米；谷物",
+    "example": "We ate corn for dinner. 我们晚餐吃了玉米。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "corner",
+    "phonetic": "/ˈkɔːnə/",
+    "meaning": "角落；拐角",
+    "example": "The shop is on the corner. 商店在拐角处。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "corporation",
+    "phonetic": "/ˌkɔːpəˈreɪʃən/",
+    "meaning": "公司；法人",
+    "example": "He works for a large corporation. 他在一家大公司工作。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "correct",
+    "phonetic": "/kəˈrekt/",
+    "meaning": "正确的；改正",
+    "example": "That's the correct answer. 那是正确答案。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "correction",
+    "phonetic": "/kəˈrekʃən/",
+    "meaning": "改正；修正",
+    "example": "Make the necessary corrections. 做必要的修改。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "correspond",
+    "phonetic": "/ˌkɒrɪˈspɒnd/",
+    "meaning": "符合；通信",
+    "example": "Your account corresponds with hers. 你的叙述与她的相符。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "correspondence",
+    "phonetic": "/ˌkɒrɪˈspɒndəns/",
+    "meaning": "通信；一致",
+    "example": "We have regular correspondence. 我们定期通信。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "correspondent",
+    "phonetic": "/ˌkɒrɪˈspɒndənt/",
+    "meaning": "记者；通讯员",
+    "example": "He is a foreign correspondent. 他是一名驻外记者。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "corresponding",
+    "phonetic": "/ˌkɒrɪˈspɒndɪŋ/",
+    "meaning": "相应的；一致的",
+    "example": "The corresponding page is missing. 相应的页面不见了。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "corridor",
+    "phonetic": "/ˈkɒrɪdɔː/",
+    "meaning": "走廊；通道",
+    "example": "Walk down the corridor. 沿着走廊走。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "corrupt",
+    "phonetic": "/kəˈrʌpt/",
+    "meaning": "腐败的；堕落的",
+    "example": "He was a corrupt politician. 他是一个腐败的政客。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cost",
+    "phonetic": "/kɒst/",
+    "meaning": "花费；成本",
+    "example": "How much does it cost? 它值多少钱？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "costly",
+    "phonetic": "/ˈkɒstli/",
+    "meaning": "昂贵的；代价高的",
+    "example": "This is a costly mistake. 这是一个代价高昂的错误。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cottage",
+    "phonetic": "/ˈkɒtɪdʒ/",
+    "meaning": "小屋；村舍",
+    "example": "They lived in a small cottage. 他们住在一间小村舍里。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cotton",
+    "phonetic": "/ˈkɒtn/",
+    "meaning": "棉花；棉线",
+    "example": "This shirt is made of cotton. 这件衬衫是棉的。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cough",
+    "phonetic": "/kɒf/",
+    "meaning": "咳嗽；咳嗽声",
+    "example": "He has a bad cough. 他咳嗽得很厉害。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "could",
+    "phonetic": "/kʊd/",
+    "meaning": "能够；可能",
+    "example": "Could you help me? 你能帮我吗？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "council",
+    "phonetic": "/ˈkaʊnsəl/",
+    "meaning": "委员会；理事会",
+    "example": "The council meets every month. 委员会每月开会。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "counsel",
+    "phonetic": "/ˈkaʊnsəl/",
+    "meaning": "劝告；律师",
+    "example": "Seek legal counsel. 寻求法律咨询。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "count",
+    "phonetic": "/kaʊnt/",
+    "meaning": "计数；认为",
+    "example": "Count the apples. 数一下苹果。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "counter",
+    "phonetic": "/ˈkaʊntə/",
+    "meaning": "柜台；计数器",
+    "example": "Pay at the counter. 在柜台付款。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "country",
+    "phonetic": "/ˈkʌntri/",
+    "meaning": "国家；乡村",
+    "example": "I love my country. 我爱我的国家。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "countryside",
+    "phonetic": "/ˈkʌntrɪsaɪd/",
+    "meaning": "农村；乡下",
+    "example": "We went to the countryside. 我们去了乡下。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "county",
+    "phonetic": "/ˈkaʊnti/",
+    "meaning": "郡；县",
+    "example": "He lives in another county. 他住在另一个县。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "couple",
+    "phonetic": "/ˈkʌpl/",
+    "meaning": "一对；夫妇",
+    "example": "They are a happy couple. 他们是一对幸福的夫妇。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "courage",
+    "phonetic": "/ˈkʌrɪdʒ/",
+    "meaning": "勇气；胆量",
+    "example": "He showed great courage. 他表现出极大的勇气。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 1
+  },
+  {
+    "word": "course",
+    "phonetic": "/kɔːs/",
+    "meaning": "课程；过程",
+    "example": "I'm taking a math course. 我在修一门数学课程。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "court",
+    "phonetic": "/kɔːt/",
+    "meaning": "法院；法庭",
+    "example": "The case went to court. 这个案件上了法庭。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cousin",
+    "phonetic": "/ˈkʌzən/",
+    "meaning": "堂兄弟姐妹",
+    "example": "She is my cousin. 她是我的堂妹。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cover",
+    "phonetic": "/ˈkʌvə/",
+    "meaning": "覆盖；封面",
+    "example": "Cover the pot. 盖上锅盖。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cow",
+    "phonetic": "/kaʊ/",
+    "meaning": "奶牛；母牛",
+    "example": "The cow gives milk. 奶牛产奶。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cozy",
+    "phonetic": "/ˈkəʊzi/",
+    "meaning": "舒适的；温暖的",
+    "example": "The room feels cozy. 房间感觉很舒适。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "crack",
+    "phonetic": "/kræk/",
+    "meaning": "裂缝；裂开",
+    "example": "There's a crack in the wall. 墙上有一条裂缝。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "craft",
+    "phonetic": "/krɑːft/",
+    "meaning": "工艺；手艺",
+    "example": "She is skilled in craft. 她手艺精湛。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "crash",
+    "phonetic": "/kræʃ/",
+    "meaning": "碰撞；崩溃",
+    "example": "The car crashed into a tree. 汽车撞到了树上。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "crawl",
+    "phonetic": "/krɔːl/",
+    "meaning": "爬行；缓慢行进",
+    "example": "The baby crawled across the floor. 婴儿在地板上爬行。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "crazy",
+    "phonetic": "/ˈkreɪzi/",
+    "meaning": "疯狂的；狂热的",
+    "example": "You must be crazy. 你一定是疯了。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cream",
+    "phonetic": "/kriːm/",
+    "meaning": "奶油；乳霜",
+    "example": "Put some cream in your coffee. 在你的咖啡里加些奶油。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "create",
+    "phonetic": "/kriːˈeɪt/",
+    "meaning": "创造；创作",
+    "example": "God created the world. 上帝创造了世界。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "creation",
+    "phonetic": "/kriːˈeɪʃən/",
+    "meaning": "创造；创作",
+    "example": "The creation took many years. 创作花了很多年。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "creative",
+    "phonetic": "/kriːˈeɪtɪv/",
+    "meaning": "创造性的；有创造力的",
+    "example": "She is a creative artist. 她是一位有创造力的艺术家。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "creature",
+    "phonetic": "/ˈkriːtʃə/",
+    "meaning": "生物；动物",
+    "example": "What a strange creature! 多么奇怪的生物啊！",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "credit",
+    "phonetic": "/ˈkredɪt/",
+    "meaning": "信用；信贷",
+    "example": "Pay with credit card. 用信用卡支付。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "crew",
+    "phonetic": "/kruː/",
+    "meaning": "全体船员；全体人员",
+    "example": "The crew worked hard. 全体船员努力工作。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cricket",
+    "phonetic": "/ˈkrɪkɪt/",
+    "meaning": "蟋蟀；板球",
+    "example": "We heard crickets at night. 我们晚上听到蟋蟀叫声。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cry",
+    "phonetic": "/kraɪ/",
+    "meaning": "哭；叫喊",
+    "example": "Don't cry",
+    "difficulty": 1,
+    "category": "1",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "crystal",
+    "phonetic": "/ˈkrɪstəl/",
+    "meaning": "水晶；晶体",
+    "example": "She wore a crystal necklace. 她戴着水晶项链。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cube",
+    "phonetic": "/kjuːb/",
+    "meaning": "立方体；立方",
+    "example": "A sugar cube. 一块方糖。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cue",
+    "phonetic": "/kjuː/",
+    "meaning": "提示；暗示",
+    "example": "That was your cue to speak. 那是你说话的提示。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cultivate",
+    "phonetic": "/ˈkʌltɪveɪt/",
+    "meaning": "培养；耕作",
+    "example": "They cultivate corn. 他们种植玉米。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "culture",
+    "phonetic": "/ˈkʌltʃə/",
+    "meaning": "文化；文明",
+    "example": "We should respect different cultures. 我们应该尊重不同的文化。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cup",
+    "phonetic": "/kʌp/",
+    "meaning": "杯子；一杯的量",
+    "example": "Have a cup of tea. 喝杯茶吧。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cupboard",
+    "phonetic": "/ˈkʌbəd/",
+    "meaning": "碗橱；橱柜",
+    "example": "Put the dishes in the cupboard. 把盘子放进碗橱里。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cure",
+    "phonetic": "/kjʊə/",
+    "meaning": "治愈；疗法",
+    "example": "Is there a cure for this disease? 这种病有治愈方法吗？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "curiosity",
+    "phonetic": "/ˌkjʊəriˈɒsəti/",
+    "meaning": "好奇心；好奇",
+    "example": "Children have natural curiosity. 孩子们有天生的好奇心。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "curious",
+    "phonetic": "/ˈkjʊəriəs/",
+    "meaning": "好奇的；奇特的",
+    "example": "I'm curious about that. 我对那件事很好奇。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "current",
+    "phonetic": "/ˈkʌrənt/",
+    "meaning": "当前的；电流",
+    "example": "What is your current address? 你现在的地址是什么？",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "curriculum",
+    "phonetic": "/kəˈrɪkjʊləm/",
+    "meaning": "课程",
+    "example": "This is part of the school curriculum. 这是学校课程的一部分。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "curse",
+    "phonetic": "/kɜːs/",
+    "meaning": "诅咒；咒骂",
+    "example": "She put a curse on him. 她诅咒了他。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "curtain",
+    "phonetic": "/ˈkɜːtən/",
+    "meaning": "窗帘；幕",
+    "example": "Draw the curtains. 拉上窗帘。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "curve",
+    "phonetic": "/kɜːv/",
+    "meaning": "曲线；弯曲",
+    "example": "The road has a sharp curve. 这条路有一个急转弯。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cushion",
+    "phonetic": "/ˈkʊʃən/",
+    "meaning": "垫子；缓冲",
+    "example": "Sit on the cushion. 坐在垫子上。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "custom",
+    "phonetic": "/ˈkʌstəm/",
+    "meaning": "习惯；风俗",
+    "example": "It's a local custom. 这是当地的风俗。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "customer",
+    "phonetic": "/ˈkʌstəmə/",
+    "meaning": "顾客；客户",
+    "example": "The customer is always right. 顾客永远是对的。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cut",
+    "phonetic": "/kʌt/",
+    "meaning": "切；割",
+    "example": "Cut the bread. 切面包。",
+    "difficulty": 1,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cycle",
+    "phonetic": "/ˈsaɪkəl/",
+    "meaning": "循环；周期",
+    "example": "The seasons cycle every year. 季节每年循环。",
+    "difficulty": 2,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  },
+  {
+    "word": "cylinder",
+    "phonetic": "/ˈsɪlɪndə/",
+    "meaning": "圆柱体；汽缸",
+    "example": "The engine has four cylinders. 发动机有四个汽缸。",
+    "difficulty": 3,
+    "category": "四级",
+    "is_mastered": false,
+    "wrong_count": 0
+  }
+]

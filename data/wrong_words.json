@@ -1,0 +1,24 @@
+{
+  "courage": {
+    "word": "courage",
+    "phonetic": "/ˈkʌrɪdʒ/",
+    "meaning": "勇气；胆量",
+    "example": "He showed great courage. 他表现出极大的勇气。",
+    "difficulty": 2,
+    "category": "四级",
+    "wrong_count": 1,
+    "first_wrong_date": "2026-04-25",
+    "last_wrong_date": "2026-04-25"
+  },
+  "baggage": {
+    "word": "baggage",
+    "phonetic": "/ˈbæɡɪdʒ/",
+    "meaning": "行李",
+    "example": "We have too much baggage. 我们行李太多了。",
+    "difficulty": 2,
+    "category": "四级",
+    "wrong_count": 1,
+    "first_wrong_date": "2026-04-25",
+    "last_wrong_date": "2026-04-25"
+  }
+}
