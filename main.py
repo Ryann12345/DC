@@ -39,10 +39,7 @@ class App(ctk.CTk):
         self.sidebar.pack(side="left", fill="y")
         self.sidebar.pack_propagate(False)
         
-        logo_frame = ctk.CTkFrame(
-            self.sidebar,
-            fg_color="transparent"
-        )
+        logo_frame = ctk.CTkFrame(self.sidebar, fg_color="transparent")
         logo_frame.pack(pady=(40, 50), padx=20)
         
         logo_label = ctk.CTkLabel(
@@ -69,10 +66,7 @@ class App(ctk.CTk):
         )
         subtitle_label.pack()
         
-        nav_frame = ctk.CTkFrame(
-            self.sidebar,
-            fg_color="transparent"
-        )
+        nav_frame = ctk.CTkFrame(self.sidebar, fg_color="transparent")
         nav_frame.pack(pady=0, padx=15, fill="x")
         
         nav_items = [
@@ -97,10 +91,7 @@ class App(ctk.CTk):
             btn.pack(pady=5, fill="x")
             self.sidebar_buttons[page_id] = btn
         
-        bottom_frame = ctk.CTkFrame(
-            self.sidebar,
-            fg_color="transparent"
-        )
+        bottom_frame = ctk.CTkFrame(self.sidebar, fg_color="transparent")
         bottom_frame.pack(side="bottom", pady=30, padx=15, fill="x")
         
         import_btn = ctk.CTkButton(
@@ -798,8 +789,11 @@ class GamePage(ctk.CTkFrame):
         self.correct_index = options.index(correct_meaning)
         
         for i, btn in enumerate(self.option_buttons):
+            display_text = options[i]
+            if len(display_text) > 25:
+                display_text = display_text[:22] + "..."
             btn.configure(
-                text=options[i] if len(options[i]) <= 20 else options[i][:20] + "...",
+                text=display_text,
                 fg_color=Colors.BG_TERTIARY,
                 text_color=Colors.TEXT_PRIMARY,
                 state="normal"
@@ -853,8 +847,12 @@ class GamePage(ctk.CTkFrame):
             self.current_streak = 0
             self.data_manager.answer_wrong(word)
             
+            correct_text = self.current_options[self.correct_index]
+            if len(correct_text) > 15:
+                correct_text = correct_text[:12] + "..."
+            
             self.feedback_label.configure(
-                text=f"{Messages.ANSWER_WRONG}，正确答案是：{self.current_options[self.correct_index]}",
+                text=f"{Messages.ANSWER_WRONG}，正确答案是：{correct_text}",
                 text_color=Colors.DANGER
             )
             
@@ -998,7 +996,7 @@ class WrongPage(ctk.CTkFrame):
         self.empty_frame.pack_forget()
         self.scroll_frame.pack(fill="both", expand=True)
         
-        for idx, ww in enumerate(wrong_words):
+        for ww in wrong_words:
             card = ctk.CTkFrame(
                 self.scroll_frame,
                 fg_color=Colors.BG_SECONDARY,
