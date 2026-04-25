@@ -1,0 +1,222 @@
+import csv
+import json
+import os
+import random
+from dataclasses import dataclass, asdict
+from datetime import datetime
+from typing import List, Dict, Optional
+
+@dataclass
+class Word:
+    word: str
+    phonetic: str = ""
+    meaning: str = ""
+    example: str = ""
+    difficulty: int = 1
+    category: str = "四级"
+    is_mastered: bool = False
+    wrong_count: int = 0
+
+@dataclass
+class LearningProgress:
+    total_words: int = 0
+    mastered_words: int = 0
+    wrong_words: int = 0
+    today_practice: int = 0
+    current_level: int = 1
+    total_score: int = 0
+    streak: int = 0
+    last_practice_date: str = ""
+
+@dataclass
+class WrongWord:
+    word: str
+    phonetic: str
+    meaning: str
+    example: str
+    difficulty: int
+    category: str
+    wrong_count: int
+    first_wrong_date: str
+    last_wrong_date: str
+
+class DataManager:
+    def __init__(self, data_dir: str = None):
+        if data_dir is None:
+            data_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+        self.data_dir = data_dir
+        self.words_file = os.path.join(data_dir, "words.json")
+        self.progress_file = os.path.join(data_dir, "progress.json")
+        self.wrong_words_file = os.path.join(data_dir, "wrong_words.json")
+        
+        self.words: List[Word] = []
+        self.progress: LearningProgress = LearningProgress()
+        self.wrong_words: Dict[str, WrongWord] = {}
+        
+        self._ensure_data_dir()
+        self._load_data()
+        self._check_today()
+    
+    def _ensure_data_dir(self):
+        if not os.path.exists(self.data_dir):
+            os.makedirs(self.data_dir)
+    
+    def _check_today(self):
+        today = datetime.now().strftime("%Y-%m-%d")
+        if self.progress.last_practice_date != today:
+            self.progress.today_practice = 0
+            self.progress.streak = 0
+            self._save_progress()
+    
+    def _load_data(self):
+        if os.path.exists(self.words_file):
+            with open(self.words_file, "r", encoding="utf-8") as f:
+                words_data = json.load(f)
+                self.words = [Word(**w) for w in words_data]
+        
+        if os.path.exists(self.progress_file):
+            with open(self.progress_file, "r", encoding="utf-8") as f:
+                progress_data = json.load(f)
+                self.progress = LearningProgress(**progress_data)
+        
+        if os.path.exists(self.wrong_words_file):
+            with open(self.wrong_words_file, "r", encoding="utf-8") as f:
+                wrong_data = json.load(f)
+                self.wrong_words = {k: WrongWord(**v) for k, v in wrong_data.items()}
+    
+    def _save_words(self):
+        with open(self.words_file, "w", encoding="utf-8") as f:
+            json.dump([asdict(w) for w in self.words], f, ensure_ascii=False, indent=2)
+    
+    def _save_progress(self):
+        with open(self.progress_file, "w", encoding="utf-8") as f:
+            json.dump(asdict(self.progress), f, ensure_ascii=False, indent=2)
+    
+    def _save_wrong_words(self):
+        with open(self.wrong_words_file, "w", encoding="utf-8") as f:
+            json.dump({k: asdict(v) for k, v in self.wrong_words.items()}, f, ensure_ascii=False, indent=2)
+    
+    def import_csv(self, csv_path: str) -> int:
+        imported_count = 0
+        existing_words = {w.word for w in self.words}
+        
+        with open(csv_path, "r", encoding="utf-8") as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                word_text = row.get("单词", "").strip()
+                if not word_text or word_text in existing_words:
+                    continue
+                
+                word = Word(
+                    word=word_text,
+                    phonetic=row.get("音标", "").strip(),
+                    meaning=row.get("中文释义", "").strip(),
+                    example=row.get("例句", "").strip(),
+                    difficulty=int(row.get("难度", 1) or 1),
+                    category=row.get("所属类别", "四级").strip()
+                )
+                self.words.append(word)
+                existing_words.add(word_text)
+                imported_count += 1
+        
+        if imported_count > 0:
+            self._save_words()
+            self.progress.total_words = len(self.words)
+            self._save_progress()
+        
+        return imported_count
+    
+    def get_words_for_level(self, level: int, count: int = 10) -> List[Word]:
+        available_words = [w for w in self.words if not w.is_mastered]
+        
+        if len(available_words) < count:
+            available_words = self.words.copy()
+        
+        random.shuffle(available_words)
+        return available_words[:count]
+    
+    def get_wrong_words_for_practice(self, count: int = 10) -> List[Word]:
+        wrong_word_list = list(self.wrong_words.values())
+        random.shuffle(wrong_word_list)
+        
+        words = []
+        for ww in wrong_word_list[:count]:
+            word = Word(
+                word=ww.word,
+                phonetic=ww.phonetic,
+                meaning=ww.meaning,
+                example=ww.example,
+                difficulty=ww.difficulty,
+                category=ww.category,
+                wrong_count=ww.wrong_count
+            )
+            words.append(word)
+        
+        return words
+    
+    def answer_correct(self, word: Word, score: int):
+        word.is_mastered = True
+        self.progress.mastered_words = len([w for w in self.words if w.is_mastered])
+        self.progress.total_score += score
+        self.progress.streak += 1
+        self.progress.today_practice += 1
+        self.progress.last_practice_date = datetime.now().strftime("%Y-%m-%d")
+        
+        if word.word in self.wrong_words:
+            del self.wrong_words[word.word]
+            self.progress.wrong_words = len(self.wrong_words)
+        
+        self._save_words()
+        self._save_progress()
+        self._save_wrong_words()
+    
+    def answer_wrong(self, word: Word):
+        word.wrong_count += 1
+        self.progress.streak = 0
+        self.progress.today_practice += 1
+        self.progress.last_practice_date = datetime.now().strftime("%Y-%m-%d")
+        
+        today = datetime.now().strftime("%Y-%m-%d")
+        if word.word in self.wrong_words:
+            self.wrong_words[word.word].wrong_count += 1
+            self.wrong_words[word.word].last_wrong_date = today
+        else:
+            self.wrong_words[word.word] = WrongWord(
+                word=word.word,
+                phonetic=word.phonetic,
+                meaning=word.meaning,
+                example=word.example,
+                difficulty=word.difficulty,
+                category=word.category,
+                wrong_count=1,
+                first_wrong_date=today,
+                last_wrong_date=today
+            )
+        
+        self.progress.wrong_words = len(self.wrong_words)
+        
+        self._save_words()
+        self._save_progress()
+        self._save_wrong_words()
+    
+    def get_all_wrong_words(self) -> List[WrongWord]:
+        return list(self.wrong_words.values())
+    
+    def clear_wrong_word(self, word_text: str):
+        if word_text in self.wrong_words:
+            del self.wrong_words[word_text]
+            self.progress.wrong_words = len(self.wrong_words)
+            self._save_progress()
+            self._save_wrong_words()
+    
+    def get_progress(self) -> LearningProgress:
+        return self.progress
+    
+    def get_total_words(self) -> int:
+        return len(self.words)
+    
+    def has_words(self) -> bool:
+        return len(self.words) > 0
+    
+    def get_all_meanings(self) -> List[str]:
+        return [w.meaning for w in self.words]
