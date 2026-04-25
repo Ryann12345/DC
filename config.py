@@ -65,9 +65,9 @@ class Levels:
     
     @staticmethod
     def get_score(streak: int) -> int:
-        base = Sizes.WORDS_PER_LEVEL
+        base = Levels.SCORE_PER_WORD
         if streak >= 5:
-            return int(base * BONUS_STREAK_MULTIPLIER)
+            return int(base * Levels.BONUS_STREAK_MULTIPLIER)
         return base
 
 class Messages:
