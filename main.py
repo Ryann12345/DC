@@ -119,52 +119,104 @@ class ImportPreviewDialog(ctk.CTkToplevel):
                 header_frame = ctk.CTkFrame(inner, fg_color="transparent")
                 header_frame.pack(fill="x")
                 
-                num_label = ctk.CTkLabel(
+                num_frame = ctk.CTkFrame(
                     header_frame,
-                    text=f"第 {idx} 条",
-                    font=Fonts.SMALL,
-                    text_color=Colors.PRIMARY,
-                    fg_color=Colors.PRIMARY_LIGHT + "30",
+                    fg_color=Colors.BG_SECONDARY,
                     corner_radius=6
                 )
-                num_label.pack(side="left", padx=(0, 10), ipadx=8, ipady=2)
+                num_frame.pack(side="left", padx=(0, 10))
+                
+                num_label = ctk.CTkLabel(
+                    num_frame,
+                    text=f"第 {idx} 条",
+                    font=Fonts.SMALL,
+                    text_color=Colors.PRIMARY
+                )
+                num_label.pack(padx=8, pady=2)
                 
                 word_text = row_data.get('word', '')
                 if word_text:
                     word_label = ctk.CTkLabel(
                         header_frame,
                         text=word_text,
-                        font=Fonts.MEDIUM,
+                        font=Fonts.LARGE,
                         text_color=Colors.TEXT_PRIMARY
                     )
                     word_label.pack(side="left")
                 
+                right_info_frame = ctk.CTkFrame(header_frame, fg_color="transparent")
+                right_info_frame.pack(side="right")
+                
+                difficulty_text = row_data.get('difficulty', '')
+                if difficulty_text:
+                    diff_frame = ctk.CTkFrame(
+                        right_info_frame,
+                        fg_color=Colors.INFO,
+                        corner_radius=4
+                    )
+                    diff_frame.pack(side="left", padx=(0, 8))
+                    diff_label = ctk.CTkLabel(
+                        diff_frame,
+                        text=f"难度 {difficulty_text}",
+                        font=Fonts.TINY,
+                        text_color="white"
+                    )
+                    diff_label.pack(padx=6, pady=2)
+                
+                category_text = row_data.get('category', '')
+                if category_text:
+                    cat_frame = ctk.CTkFrame(
+                        right_info_frame,
+                        fg_color=Colors.SECONDARY,
+                        corner_radius=4
+                    )
+                    cat_frame.pack(side="left")
+                    cat_label = ctk.CTkLabel(
+                        cat_frame,
+                        text=category_text,
+                        font=Fonts.TINY,
+                        text_color="white"
+                    )
+                    cat_label.pack(padx=6, pady=2)
+                
                 details_frame = ctk.CTkFrame(inner, fg_color="transparent")
                 details_frame.pack(fill="x", pady=(10, 0))
                 
-                details_text = []
-                if row_data.get('phonetic'):
-                    details_text.append(f"音标：{row_data['phonetic']}")
-                if row_data.get('meaning'):
-                    meaning = row_data['meaning']
-                    if len(meaning) > 30:
-                        meaning = meaning[:27] + "..."
-                    details_text.append(f"释义：{meaning}")
-                if row_data.get('example'):
-                    example = row_data['example']
-                    if len(example) > 40:
-                        example = example[:37] + "..."
-                    details_text.append(f"例句：{example}")
-                
-                if details_text:
-                    details_label = ctk.CTkLabel(
+                meaning_text = row_data.get('meaning', '')
+                if meaning_text:
+                    meaning_label = ctk.CTkLabel(
                         details_frame,
-                        text=" | ".join(details_text),
-                        font=Fonts.SMALL,
+                        text=f"释义：{meaning_text}",
+                        font=Fonts.NORMAL,
                         text_color=Colors.TEXT_SECONDARY,
                         justify="left"
                     )
-                    details_label.pack(anchor="w")
+                    meaning_label.pack(anchor="w")
+                
+                phonetic_text = row_data.get('phonetic', '')
+                if phonetic_text:
+                    phonetic_label = ctk.CTkLabel(
+                        details_frame,
+                        text=f"音标：{phonetic_text}",
+                        font=Fonts.SMALL,
+                        text_color=Colors.TEXT_LIGHT,
+                        justify="left"
+                    )
+                    phonetic_label.pack(anchor="w", pady=(4, 0))
+                
+                example_text = row_data.get('example', '')
+                if example_text:
+                    if len(example_text) > 50:
+                        example_text = example_text[:47] + "..."
+                    example_label = ctk.CTkLabel(
+                        details_frame,
+                        text=f"例句：{example_text}",
+                        font=Fonts.SMALL,
+                        text_color=Colors.TEXT_LIGHT,
+                        justify="left",
+                        wraplength=600
+                    )
+                    example_label.pack(anchor="w", pady=(4, 0))
         
         button_frame = ctk.CTkFrame(main_frame, fg_color="transparent")
         button_frame.pack(fill="x")
