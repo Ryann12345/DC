@@ -8,6 +8,383 @@ from models import DataManager, Word, WrongWord
 from config import Colors, Fonts, Sizes, Levels, Messages
 
 
+FIELD_NAMES_CN = {
+    "word": "单词",
+    "phonetic": "音标",
+    "meaning": "中文释义",
+    "example": "例句",
+    "difficulty": "难度",
+    "category": "类别"
+}
+
+
+class ImportPreviewDialog(ctk.CTkToplevel):
+    def __init__(self, parent, preview_data: Dict, file_path: str, data_manager: DataManager, on_import_complete=None):
+        super().__init__(parent)
+        
+        self.preview_data = preview_data
+        self.file_path = file_path
+        self.data_manager = data_manager
+        self.on_import_complete = on_import_complete
+        self.result = None
+        
+        self.title("导入预览")
+        self.geometry("800x600")
+        self.minsize(700, 500)
+        self.transient(parent)
+        self.grab_set()
+        
+        self._create_ui()
+        self.center_window()
+    
+    def center_window(self):
+        self.update_idletasks()
+        width = self.winfo_width()
+        height = self.winfo_height()
+        x = (self.winfo_screenwidth() // 2) - (width // 2)
+        y = (self.winfo_screenheight() // 2) - (height // 2)
+        self.geometry(f"{width}x{height}+{x}+{y}")
+    
+    def _create_ui(self):
+        main_frame = ctk.CTkFrame(self, fg_color="transparent")
+        main_frame.pack(fill="both", expand=True, padx=20, pady=20)
+        
+        title_frame = ctk.CTkFrame(main_frame, fg_color=Colors.PRIMARY, corner_radius=Sizes.CARD_RADIUS)
+        title_frame.pack(fill="x", pady=(0, 15))
+        
+        title_inner = ctk.CTkFrame(title_frame, fg_color="transparent")
+        title_inner.pack(padx=20, pady=15)
+        
+        title_label = ctk.CTkLabel(
+            title_inner,
+            text="📋 导入预览",
+            font=Fonts.LARGE,
+            text_color="white"
+        )
+        title_label.pack(anchor="w")
+        
+        info_text = f"共检测到 {self.preview_data.get('total_rows', 0)} 条数据"
+        detected_fields = self.preview_data.get('fields', [])
+        if detected_fields:
+            fields_text = "、".join([FIELD_NAMES_CN.get(f, f) for f in detected_fields])
+            info_text += f" | 识别到字段：{fields_text}"
+        
+        info_label = ctk.CTkLabel(
+            title_inner,
+            text=info_text,
+            font=Fonts.SMALL,
+            text_color=Colors.PRIMARY_LIGHT
+        )
+        info_label.pack(anchor="w", pady=(5, 0))
+        
+        preview_frame = ctk.CTkFrame(main_frame, fg_color=Colors.BG_SECONDARY, corner_radius=Sizes.CARD_RADIUS)
+        preview_frame.pack(fill="both", expand=True, pady=(0, 15))
+        
+        preview_label = ctk.CTkLabel(
+            preview_frame,
+            text="前 5 条数据预览：",
+            font=Fonts.MEDIUM,
+            text_color=Colors.TEXT_PRIMARY
+        )
+        preview_label.pack(anchor="w", padx=20, pady=(15, 10))
+        
+        scroll_frame = ctk.CTkScrollableFrame(
+            preview_frame,
+            fg_color="transparent",
+            corner_radius=0
+        )
+        scroll_frame.pack(fill="both", expand=True, padx=15, pady=(0, 15))
+        
+        preview_rows = self.preview_data.get('preview_rows', [])
+        if not preview_rows:
+            empty_label = ctk.CTkLabel(
+                scroll_frame,
+                text="暂无预览数据",
+                font=Fonts.NORMAL,
+                text_color=Colors.TEXT_SECONDARY
+            )
+            empty_label.pack(pady=20)
+        else:
+            for idx, row_data in enumerate(preview_rows, 1):
+                card = ctk.CTkFrame(
+                    scroll_frame,
+                    fg_color=Colors.BG_TERTIARY,
+                    corner_radius=Sizes.CARD_RADIUS
+                )
+                card.pack(fill="x", pady=(0, 10))
+                
+                inner = ctk.CTkFrame(card, fg_color="transparent")
+                inner.pack(padx=15, pady=12, fill="x")
+                
+                header_frame = ctk.CTkFrame(inner, fg_color="transparent")
+                header_frame.pack(fill="x")
+                
+                num_label = ctk.CTkLabel(
+                    header_frame,
+                    text=f"第 {idx} 条",
+                    font=Fonts.SMALL,
+                    text_color=Colors.PRIMARY,
+                    fg_color=Colors.PRIMARY_LIGHT + "30",
+                    corner_radius=6
+                )
+                num_label.pack(side="left", padx=(0, 10), ipadx=8, ipady=2)
+                
+                word_text = row_data.get('word', '')
+                if word_text:
+                    word_label = ctk.CTkLabel(
+                        header_frame,
+                        text=word_text,
+                        font=Fonts.MEDIUM,
+                        text_color=Colors.TEXT_PRIMARY
+                    )
+                    word_label.pack(side="left")
+                
+                details_frame = ctk.CTkFrame(inner, fg_color="transparent")
+                details_frame.pack(fill="x", pady=(10, 0))
+                
+                details_text = []
+                if row_data.get('phonetic'):
+                    details_text.append(f"音标：{row_data['phonetic']}")
+                if row_data.get('meaning'):
+                    meaning = row_data['meaning']
+                    if len(meaning) > 30:
+                        meaning = meaning[:27] + "..."
+                    details_text.append(f"释义：{meaning}")
+                if row_data.get('example'):
+                    example = row_data['example']
+                    if len(example) > 40:
+                        example = example[:37] + "..."
+                    details_text.append(f"例句：{example}")
+                
+                if details_text:
+                    details_label = ctk.CTkLabel(
+                        details_frame,
+                        text=" | ".join(details_text),
+                        font=Fonts.SMALL,
+                        text_color=Colors.TEXT_SECONDARY,
+                        justify="left"
+                    )
+                    details_label.pack(anchor="w")
+        
+        button_frame = ctk.CTkFrame(main_frame, fg_color="transparent")
+        button_frame.pack(fill="x")
+        
+        cancel_btn = ctk.CTkButton(
+            button_frame,
+            text="取消",
+            font=Fonts.MEDIUM,
+            height=45,
+            width=120,
+            corner_radius=Sizes.BUTTON_RADIUS,
+            fg_color=Colors.BG_TERTIARY,
+            text_color=Colors.TEXT_PRIMARY,
+            hover_color=Colors.BORDER,
+            command=self._on_cancel
+        )
+        cancel_btn.pack(side="left")
+        
+        confirm_btn = ctk.CTkButton(
+            button_frame,
+            text="确认导入",
+            font=Fonts.MEDIUM,
+            height=45,
+            width=120,
+            corner_radius=Sizes.BUTTON_RADIUS,
+            fg_color=Colors.PRIMARY,
+            hover_color=Colors.PRIMARY_DARK,
+            command=self._on_confirm
+        )
+        confirm_btn.pack(side="right")
+    
+    def _on_cancel(self):
+        self.result = False
+        self.destroy()
+    
+    def _on_confirm(self):
+        try:
+            result = self.data_manager.import_csv(self.file_path)
+            
+            if len(result) == 3:
+                count, error_rows, error_details = result
+            else:
+                count, error_rows = result
+                error_details = []
+            
+            self.result = (count, error_rows, error_details)
+            self.destroy()
+            
+            if self.on_import_complete:
+                self.on_import_complete(count, error_rows, error_details)
+                
+        except Exception as e:
+            messagebox.showerror("导入失败", Messages.IMPORT_ERROR.format(str(e)))
+            self.result = False
+            self.destroy()
+
+
+class DailyGoalDialog(ctk.CTkToplevel):
+    def __init__(self, parent, current_goal: int, on_save=None):
+        super().__init__(parent)
+        
+        self.current_goal = current_goal
+        self.on_save = on_save
+        self.result = None
+        
+        self.title("设置每日学习目标")
+        self.geometry("400x250")
+        self.transient(parent)
+        self.grab_set()
+        
+        self._create_ui()
+        self.center_window()
+    
+    def center_window(self):
+        self.update_idletasks()
+        width = self.winfo_width()
+        height = self.winfo_height()
+        x = (self.winfo_screenwidth() // 2) - (width // 2)
+        y = (self.winfo_screenheight() // 2) - (height // 2)
+        self.geometry(f"{width}x{height}+{x}+{y}")
+    
+    def _create_ui(self):
+        main_frame = ctk.CTkFrame(self, fg_color="transparent")
+        main_frame.pack(fill="both", expand=True, padx=30, pady=30)
+        
+        title_label = ctk.CTkLabel(
+            main_frame,
+            text="🎯 设置每日学习目标",
+            font=Fonts.LARGE,
+            text_color=Colors.TEXT_PRIMARY
+        )
+        title_label.pack(pady=(0, 20))
+        
+        desc_label = ctk.CTkLabel(
+            main_frame,
+            text="设置每天计划练习的单词数量",
+            font=Fonts.SMALL,
+            text_color=Colors.TEXT_SECONDARY
+        )
+        desc_label.pack(pady=(0, 20))
+        
+        input_frame = ctk.CTkFrame(main_frame, fg_color="transparent")
+        input_frame.pack(fill="x", pady=(0, 20))
+        
+        input_frame.columnconfigure(0, weight=1)
+        input_frame.columnconfigure(1, weight=1)
+        input_frame.columnconfigure(2, weight=1)
+        
+        self.goal_var = ctk.StringVar(value=str(self.current_goal))
+        
+        minus_btn = ctk.CTkButton(
+            input_frame,
+            text="-",
+            font=Fonts.HUGE,
+            height=50,
+            corner_radius=Sizes.BUTTON_RADIUS,
+            fg_color=Colors.BG_TERTIARY,
+            text_color=Colors.TEXT_PRIMARY,
+            hover_color=Colors.BORDER,
+            command=self._decrease
+        )
+        minus_btn.grid(row=0, column=0, padx=5, sticky="nsew")
+        
+        self.goal_entry = ctk.CTkEntry(
+            input_frame,
+            textvariable=self.goal_var,
+            font=Fonts.BIG_TITLE,
+            height=50,
+            corner_radius=Sizes.INPUT_RADIUS,
+            justify="center",
+            fg_color=Colors.BG_SECONDARY,
+            border_color=Colors.BORDER,
+            text_color=Colors.TEXT_PRIMARY
+        )
+        self.goal_entry.grid(row=0, column=1, padx=5, sticky="nsew")
+        
+        plus_btn = ctk.CTkButton(
+            input_frame,
+            text="+",
+            font=Fonts.HUGE,
+            height=50,
+            corner_radius=Sizes.BUTTON_RADIUS,
+            fg_color=Colors.BG_TERTIARY,
+            text_color=Colors.TEXT_PRIMARY,
+            hover_color=Colors.BORDER,
+            command=self._increase
+        )
+        plus_btn.grid(row=0, column=2, padx=5, sticky="nsew")
+        
+        unit_label = ctk.CTkLabel(
+            main_frame,
+            text="个单词/天",
+            font=Fonts.SMALL,
+            text_color=Colors.TEXT_SECONDARY
+        )
+        unit_label.pack(pady=(0, 20))
+        
+        button_frame = ctk.CTkFrame(main_frame, fg_color="transparent")
+        button_frame.pack(fill="x")
+        
+        cancel_btn = ctk.CTkButton(
+            button_frame,
+            text="取消",
+            font=Fonts.MEDIUM,
+            height=40,
+            corner_radius=Sizes.BUTTON_RADIUS,
+            fg_color=Colors.BG_TERTIARY,
+            text_color=Colors.TEXT_PRIMARY,
+            hover_color=Colors.BORDER,
+            command=self._on_cancel
+        )
+        cancel_btn.pack(side="left")
+        
+        save_btn = ctk.CTkButton(
+            button_frame,
+            text="保存",
+            font=Fonts.MEDIUM,
+            height=40,
+            corner_radius=Sizes.BUTTON_RADIUS,
+            fg_color=Colors.PRIMARY,
+            hover_color=Colors.PRIMARY_DARK,
+            command=self._on_save
+        )
+        save_btn.pack(side="right")
+    
+    def _decrease(self):
+        try:
+            val = int(self.goal_var.get())
+            if val > 1:
+                self.goal_var.set(str(val - 1))
+        except ValueError:
+            self.goal_var.set("20")
+    
+    def _increase(self):
+        try:
+            val = int(self.goal_var.get())
+            if val < 100:
+                self.goal_var.set(str(val + 1))
+        except ValueError:
+            self.goal_var.set("20")
+    
+    def _on_cancel(self):
+        self.result = False
+        self.destroy()
+    
+    def _on_save(self):
+        try:
+            goal = int(self.goal_var.get())
+            if goal < 1 or goal > 100:
+                messagebox.showwarning("提示", "请输入1-100之间的数字")
+                return
+            
+            self.result = goal
+            if self.on_save:
+                self.on_save(goal)
+            self.destroy()
+        except ValueError:
+            messagebox.showwarning("提示", "请输入有效的数字")
+
+
 class App(ctk.CTk):
     def __init__(self):
         super().__init__()
@@ -151,28 +528,90 @@ class App(ctk.CTk):
             return
         
         try:
-            count, error_rows = self.data_manager.import_csv(file_path)
+            preview_data = DataManager.preview_csv(file_path)
             
-            if error_rows:
-                error_msg = "导入完成，但以下行有问题：\n\n"
-                for err in error_rows[:10]:
-                    error_msg += f"• {err}\n"
-                if len(error_rows) > 10:
-                    error_msg += f"\n... 还有 {len(error_rows) - 10} 个问题行"
-                
-                if count > 0:
-                    error_msg += f"\n\n成功导入 {count} 个单词"
-                    messagebox.showwarning("部分导入", error_msg)
-                    self._refresh_all_pages()
-                else:
-                    messagebox.showerror("导入失败", error_msg)
-            elif count > 0:
-                messagebox.showinfo("导入成功", Messages.IMPORT_SUCCESS.format(count))
-                self._refresh_all_pages()
-            else:
-                messagebox.showinfo("提示", Messages.IMPORT_NO_NEW)
+            if not preview_data.get("success"):
+                error_msg = preview_data.get("error", "无法读取文件")
+                messagebox.showerror("预览失败", f"无法预览文件：{error_msg}")
+                return
+            
+            if not preview_data.get("fields") or "word" not in preview_data.get("fields", []):
+                messagebox.showwarning("警告", "未检测到单词列，请确保CSV包含'word'或'单词'列")
+                return
+            
+            dialog = ImportPreviewDialog(
+                self,
+                preview_data,
+                file_path,
+                self.data_manager,
+                on_import_complete=self._on_import_complete
+            )
+            self.wait_window(dialog)
+            
         except Exception as e:
             messagebox.showerror("导入失败", Messages.IMPORT_ERROR.format(str(e)))
+    
+    def _on_import_complete(self, count: int, error_rows: List[str], error_details: List[Dict]):
+        if error_rows:
+            error_msg = "导入完成，但以下行有问题：\n\n"
+            for err in error_rows[:10]:
+                error_msg += f"• {err}\n"
+            if len(error_rows) > 10:
+                error_msg += f"\n... 还有 {len(error_rows) - 10} 个问题行"
+            
+            if count > 0:
+                error_msg += f"\n\n成功导入 {count} 个单词"
+                
+                if error_details:
+                    from tkinter import messagebox as mb
+                    result = mb.askyesno("部分导入", error_msg + "\n\n是否导出错误行？")
+                    if result:
+                        self._export_error_rows(error_details)
+                else:
+                    messagebox.showwarning("部分导入", error_msg)
+                    
+                self._refresh_all_pages()
+            else:
+                if error_details:
+                    result = messagebox.askyesno("导入失败", error_msg + "\n\n是否导出错误行？")
+                    if result:
+                        self._export_error_rows(error_details)
+                else:
+                    messagebox.showerror("导入失败", error_msg)
+        elif count > 0:
+            messagebox.showinfo("导入成功", Messages.IMPORT_SUCCESS.format(count))
+            self._refresh_all_pages()
+        else:
+            messagebox.showinfo("提示", Messages.IMPORT_NO_NEW)
+    
+    def _export_error_rows(self, error_details: List[Dict]):
+        if not error_details:
+            return
+        
+        save_path = filedialog.asksaveasfilename(
+            title="保存错误行文件",
+            defaultextension=".csv",
+            filetypes=[("CSV 文件", "*.csv"), ("所有文件", "*.*")],
+            initialfile="import_errors.csv"
+        )
+        
+        if save_path:
+            success = self.data_manager.export_error_rows(error_details, save_path)
+            if success:
+                messagebox.showinfo("导出成功", f"错误行已导出到：\n{save_path}")
+            else:
+                messagebox.showerror("导出失败", "无法导出错误行")
+    
+    def _open_daily_goal_settings(self):
+        current_goal = self.data_manager.get_daily_goal()
+        
+        def on_save(goal: int):
+            self.data_manager.set_daily_goal(goal)
+            self._refresh_all_pages()
+            messagebox.showinfo("设置成功", f"每日学习目标已设置为 {goal} 个单词")
+        
+        dialog = DailyGoalDialog(self, current_goal, on_save=on_save)
+        self.wait_window(dialog)
     
     def _refresh_all_pages(self):
         for page in self.pages.values():
@@ -225,6 +664,47 @@ class HomePage(ctk.CTkFrame):
             text_color=Colors.PRIMARY_LIGHT
         )
         subtitle_label.pack(anchor="w", pady=(5, 0))
+        
+        self.daily_goal_frame = ctk.CTkFrame(welcome_inner, fg_color="transparent")
+        self.daily_goal_frame.pack(anchor="w", pady=(15, 0), fill="x")
+        
+        goal_left_frame = ctk.CTkFrame(self.daily_goal_frame, fg_color="transparent")
+        goal_left_frame.pack(side="left", fill="x", expand=True)
+        
+        self.goal_progress_label = ctk.CTkLabel(
+            goal_left_frame,
+            text="今日目标：0 / 20",
+            font=Fonts.MEDIUM,
+            text_color="white"
+        )
+        self.goal_progress_label.pack(anchor="w")
+        
+        self.goal_progress_bar = ctk.CTkProgressBar(
+            goal_left_frame,
+            height=8,
+            corner_radius=4,
+            progress_color="white",
+            fg_color=Colors.PRIMARY_DARK
+        )
+        self.goal_progress_bar.pack(anchor="w", fill="x", pady=(8, 0))
+        self.goal_progress_bar.set(0)
+        
+        goal_btn_frame = ctk.CTkFrame(self.daily_goal_frame, fg_color="transparent")
+        goal_btn_frame.pack(side="right")
+        
+        self.set_goal_btn = ctk.CTkButton(
+            goal_btn_frame,
+            text="⚙️ 设置目标",
+            font=Fonts.SMALL,
+            height=35,
+            width=100,
+            corner_radius=Sizes.BUTTON_RADIUS,
+            fg_color="white",
+            text_color=Colors.PRIMARY,
+            hover_color=Colors.PRIMARY_LIGHT,
+            command=self.app._open_daily_goal_settings
+        )
+        self.set_goal_btn.pack(side="right")
         
         stats_frame = ctk.CTkFrame(main_container, fg_color="transparent")
         stats_frame.pack(fill="x", pady=(0, 30))
@@ -381,6 +861,22 @@ class HomePage(ctk.CTkFrame):
         self.stat_labels["mastered"].configure(text=str(progress.mastered_words))
         self.stat_labels["wrong"].configure(text=str(progress.wrong_words))
         self.stat_labels["today"].configure(text=str(progress.today_practice))
+        
+        daily_goal = progress.daily_goal
+        today_practice = progress.today_practice
+        
+        if daily_goal > 0:
+            goal_progress = min(today_practice / daily_goal, 1.0)
+        else:
+            goal_progress = 0.0
+        
+        self.goal_progress_label.configure(
+            text=f"今日目标：{today_practice} / {daily_goal}"
+        )
+        self.goal_progress_bar.set(goal_progress)
+        
+        if today_practice >= daily_goal:
+            self.goal_progress_label.configure(text=f"🎉 今日目标已完成！{today_practice} / {daily_goal}")
 
 
 class GamePage(ctk.CTkFrame):

@@ -27,6 +27,7 @@ class LearningProgress:
     total_score: int = 0
     streak: int = 0
     last_practice_date: str = ""
+    daily_goal: int = 20
 
 @dataclass
 class WrongWord:
@@ -96,89 +97,166 @@ class DataManager:
         with open(self.wrong_words_file, "w", encoding="utf-8") as f:
             json.dump({k: asdict(v) for k, v in self.wrong_words.items()}, f, ensure_ascii=False, indent=2)
     
-    def import_csv(self, csv_path: str) -> tuple:
-        imported_count = 0
-        error_rows = []
-        existing_words = {w.word for w in self.words}
-        
-        field_mappings = {
-            "word": ["word", "单词"],
-            "phonetic": ["phonetic", "音标"],
-            "meaning": ["meaning", "中文释义", "释义"],
-            "example": ["example", "例句"],
-            "difficulty": ["difficulty", "难度"],
-            "category": ["category", "所属类别", "类别"]
-        }
-        
-        def _clean_key(key: str) -> str:
-            if key is None:
-                return ""
-            key = key.strip()
-            key = key.encode('ascii', 'ignore').decode('ascii')
-            key = ''.join(c for c in key if c.isprintable())
-            return key.strip()
-        
-        def _is_empty_row(row: Dict) -> bool:
-            if not row:
+    FIELD_MAPPINGS = {
+        "word": ["word", "单词", "英文单词", "词汇"],
+        "phonetic": ["phonetic", "音标", "发音", "读音"],
+        "meaning": ["meaning", "中文释义", "释义", "意思", "中文", "解释"],
+        "example": ["example", "例句", "例子", "示例"],
+        "difficulty": ["difficulty", "难度", "等级"],
+        "category": ["category", "所属类别", "类别", "分类", "等级"]
+    }
+    
+    @staticmethod
+    def _clean_field_key(key: str) -> str:
+        if key is None:
+            return ""
+        key = key.strip()
+        key = key.lower()
+        key = key.replace(" ", "").replace("\t", "")
+        return key
+    
+    @classmethod
+    def _match_field(cls, header: str, field_name: str) -> bool:
+        clean_header = cls._clean_field_key(header)
+        aliases = cls.FIELD_MAPPINGS.get(field_name, [field_name])
+        for alias in aliases:
+            clean_alias = cls._clean_field_key(alias)
+            if clean_header == clean_alias:
                 return True
-            for key, value in row.items():
-                if value and str(value).strip():
-                    return False
-            return True
+            if clean_alias in clean_header or clean_header in clean_alias:
+                return True
+        return False
+    
+    @classmethod
+    def _read_csv_with_encoding(cls, csv_path: str):
+        encodings = ["utf-8-sig", "utf-8", "gbk", "gb2312", "gb18030", "cp1252"]
+        last_error = None
         
-        def _get_field(row: Dict, field_name: str) -> str:
-            if not row:
-                return ""
-            
-            row_clean = {}
-            for key, value in row.items():
-                clean_key = _clean_key(key)
-                if clean_key:
-                    row_clean[clean_key] = value
-            
-            aliases = field_mappings.get(field_name, [field_name])
-            for alias in aliases:
-                if alias in row_clean:
-                    val = row_clean[alias]
+        for encoding in encodings:
+            try:
+                with open(csv_path, "r", encoding=encoding) as f:
+                    content = f.read()
+                return content, encoding
+            except UnicodeDecodeError as e:
+                last_error = e
+                continue
+            except Exception as e:
+                last_error = e
+                continue
+        
+        raise last_error or Exception("无法识别文件编码，请确保文件为UTF-8或GBK编码")
+    
+    @classmethod
+    def _parse_csv_rows(cls, content: str):
+        import io
+        
+        sniffer = csv.Sniffer()
+        try:
+            dialect = sniffer.sniff(content[:1024])
+        except:
+            dialect = csv.excel
+        
+        reader = csv.reader(io.StringIO(content), dialect=dialect)
+        rows = list(reader)
+        
+        if not rows:
+            return [], []
+        
+        headers = rows[0]
+        data_rows = rows[1:]
+        
+        return headers, data_rows
+    
+    @classmethod
+    def _get_field_from_row(cls, headers: List[str], row: List[str], field_name: str) -> str:
+        for idx, header in enumerate(headers):
+            if cls._match_field(header, field_name):
+                if idx < len(row):
+                    val = row[idx]
                     if val is not None:
                         return str(val).strip()
-                
-                for row_key in row_clean.keys():
-                    if _clean_key(row_key) == _clean_key(alias):
-                        val = row_clean[row_key]
-                        if val is not None:
-                            return str(val).strip()
-            
-            return ""
+        return ""
+    
+    @classmethod
+    def preview_csv(cls, csv_path: str) -> Dict[str, Any]:
+        result = {
+            "success": False,
+            "error": None,
+            "fields": [],
+            "preview_rows": [],
+            "total_rows": 0
+        }
         
         try:
-            with open(csv_path, "r", encoding="utf-8-sig") as f:
-                content = f.read()
+            content, encoding = cls._read_csv_with_encoding(csv_path)
+            headers, data_rows = cls._parse_csv_rows(content)
             
-            import io
-            reader = csv.DictReader(io.StringIO(content))
+            detected_fields = []
+            for field_name in ["word", "phonetic", "meaning", "example", "difficulty", "category"]:
+                for header in headers:
+                    if cls._match_field(header, field_name):
+                        detected_fields.append(field_name)
+                        break
             
-            actual_fields = []
-            if reader.fieldnames:
-                for fn in reader.fieldnames:
-                    if fn is not None:
-                        cleaned = _clean_key(fn)
-                        if cleaned:
-                            actual_fields.append(cleaned)
+            result["fields"] = detected_fields
+            result["total_rows"] = len(data_rows)
             
-            for row_num, row in enumerate(reader, start=2):
+            preview_rows = []
+            for row in data_rows[:5]:
+                preview_data = {
+                    "word": cls._get_field_from_row(headers, row, "word"),
+                    "phonetic": cls._get_field_from_row(headers, row, "phonetic"),
+                    "meaning": cls._get_field_from_row(headers, row, "meaning"),
+                    "example": cls._get_field_from_row(headers, row, "example"),
+                    "difficulty": cls._get_field_from_row(headers, row, "difficulty"),
+                    "category": cls._get_field_from_row(headers, row, "category"),
+                }
+                preview_rows.append(preview_data)
+            
+            result["preview_rows"] = preview_rows
+            result["success"] = True
+            
+        except Exception as e:
+            result["error"] = str(e)
+        
+        return result
+    
+    def import_csv(self, csv_path: str) -> tuple:
+        imported_count = 0
+        error_details = []
+        existing_words = {w.word for w in self.words}
+        
+        try:
+            content, encoding = self._read_csv_with_encoding(csv_path)
+            headers, data_rows = self._parse_csv_rows(content)
+            
+            has_word_field = False
+            for header in headers:
+                if self._match_field(header, "word"):
+                    has_word_field = True
+                    break
+            
+            if not has_word_field:
+                return 0, ["未找到单词列，请确保CSV包含'word'或'单词'列"]
+            
+            for row_num, row in enumerate(data_rows, start=2):
                 try:
-                    if _is_empty_row(row):
+                    if not row or all(not cell.strip() for cell in row):
                         continue
                     
-                    word_text = _get_field(row, "word")
+                    word_text = self._get_field_from_row(headers, row, "word")
                     if not word_text:
-                        error_rows.append(f"第 {row_num} 行：单词为空")
+                        error_details.append({
+                            "row_num": row_num,
+                            "error": "单词为空",
+                            "row_data": row
+                        })
                         continue
+                    
                     if word_text in existing_words:
                         continue
                     
-                    difficulty_str = _get_field(row, "difficulty")
+                    difficulty_str = self._get_field_from_row(headers, row, "difficulty")
                     try:
                         difficulty = int(difficulty_str) if difficulty_str else 1
                         if difficulty < 1 or difficulty > 5:
@@ -188,26 +266,67 @@ class DataManager:
                     
                     word = Word(
                         word=word_text,
-                        phonetic=_get_field(row, "phonetic"),
-                        meaning=_get_field(row, "meaning"),
-                        example=_get_field(row, "example"),
+                        phonetic=self._get_field_from_row(headers, row, "phonetic"),
+                        meaning=self._get_field_from_row(headers, row, "meaning"),
+                        example=self._get_field_from_row(headers, row, "example"),
                         difficulty=difficulty,
-                        category=_get_field(row, "category") or "四级"
+                        category=self._get_field_from_row(headers, row, "category") or "四级"
                     )
                     self.words.append(word)
                     existing_words.add(word_text)
                     imported_count += 1
+                    
                 except Exception as e:
-                    error_rows.append(f"第 {row_num} 行：{str(e)}")
+                    error_details.append({
+                        "row_num": row_num,
+                        "error": str(e),
+                        "row_data": row
+                    })
+                    
         except Exception as e:
-            error_rows.append(f"文件读取错误：{str(e)}")
+            return 0, [f"文件读取错误：{str(e)}"]
         
         if imported_count > 0:
             self._save_words()
             self.progress.total_words = len(self.words)
+            self.progress.mastered_words = len([w for w in self.words if w.is_mastered])
             self._save_progress()
         
-        return imported_count, error_rows
+        error_rows = []
+        for err in error_details:
+            error_rows.append(f"第 {err['row_num']} 行：{err['error']}")
+        
+        return imported_count, error_rows, error_details
+    
+    def export_error_rows(self, error_details: List[Dict], output_path: str):
+        if not error_details:
+            return False
+        
+        try:
+            with open(output_path, "w", encoding="utf-8-sig", newline="") as f:
+                writer = csv.writer(f)
+                writer.writerow(["行号", "错误信息", "原始数据"])
+                
+                for err in error_details:
+                    row_data_str = " | ".join(str(c) for c in err.get("row_data", []))
+                    writer.writerow([
+                        err.get("row_num", ""),
+                        err.get("error", ""),
+                        row_data_str
+                    ])
+            return True
+        except Exception:
+            return False
+    
+    def set_daily_goal(self, goal: int):
+        if goal >= 1 and goal <= 100:
+            self.progress.daily_goal = goal
+            self._save_progress()
+            return True
+        return False
+    
+    def get_daily_goal(self) -> int:
+        return self.progress.daily_goal
     
     def get_words_for_level(self, level: int, count: int = 10) -> List[Word]:
         available_words = [w for w in self.words if not w.is_mastered]
