@@ -160,8 +160,22 @@ class App(ctk.CTk):
             return
         
         try:
-            count = self.data_manager.import_csv(file_path)
-            if count > 0:
+            count, error_rows = self.data_manager.import_csv(file_path)
+            
+            if error_rows:
+                error_msg = "导入完成，但以下行有问题：\n\n"
+                for err in error_rows[:10]:
+                    error_msg += f"• {err}\n"
+                if len(error_rows) > 10:
+                    error_msg += f"\n... 还有 {len(error_rows) - 10} 个问题行"
+                
+                if count > 0:
+                    error_msg += f"\n\n成功导入 {count} 个单词"
+                    messagebox.showwarning("部分导入", error_msg)
+                    self._refresh_all_pages()
+                else:
+                    messagebox.showerror("导入失败", error_msg)
+            elif count > 0:
                 messagebox.showinfo("导入成功", Messages.IMPORT_SUCCESS.format(count))
                 self._refresh_all_pages()
             else:

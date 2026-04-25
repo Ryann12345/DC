@@ -96,35 +96,65 @@ class DataManager:
         with open(self.wrong_words_file, "w", encoding="utf-8") as f:
             json.dump({k: asdict(v) for k, v in self.wrong_words.items()}, f, ensure_ascii=False, indent=2)
     
-    def import_csv(self, csv_path: str) -> int:
+    def import_csv(self, csv_path: str) -> tuple:
         imported_count = 0
+        error_rows = []
         existing_words = {w.word for w in self.words}
+        
+        field_mappings = {
+            "word": ["word", "单词"],
+            "phonetic": ["phonetic", "音标"],
+            "meaning": ["meaning", "中文释义", "释义"],
+            "example": ["example", "例句"],
+            "difficulty": ["difficulty", "难度"],
+            "category": ["category", "所属类别", "类别"]
+        }
+        
+        def get_field(row: Dict, field_name: str) -> str:
+            for alias in field_mappings.get(field_name, [field_name]):
+                if alias in row and row[alias] is not None:
+                    return str(row[alias]).strip()
+            return ""
         
         with open(csv_path, "r", encoding="utf-8") as f:
             reader = csv.DictReader(f)
-            for row in reader:
-                word_text = row.get("单词", "").strip()
-                if not word_text or word_text in existing_words:
-                    continue
-                
-                word = Word(
-                    word=word_text,
-                    phonetic=row.get("音标", "").strip(),
-                    meaning=row.get("中文释义", "").strip(),
-                    example=row.get("例句", "").strip(),
-                    difficulty=int(row.get("难度", 1) or 1),
-                    category=row.get("所属类别", "四级").strip()
-                )
-                self.words.append(word)
-                existing_words.add(word_text)
-                imported_count += 1
+            for row_num, row in enumerate(reader, start=2):
+                try:
+                    word_text = get_field(row, "word")
+                    if not word_text:
+                        error_rows.append(f"第 {row_num} 行：单词为空")
+                        continue
+                    if word_text in existing_words:
+                        continue
+                    
+                    difficulty_str = get_field(row, "difficulty")
+                    try:
+                        difficulty = int(difficulty_str) if difficulty_str else 1
+                        if difficulty < 1 or difficulty > 5:
+                            difficulty = 1
+                    except ValueError:
+                        difficulty = 1
+                    
+                    word = Word(
+                        word=word_text,
+                        phonetic=get_field(row, "phonetic"),
+                        meaning=get_field(row, "meaning"),
+                        example=get_field(row, "example"),
+                        difficulty=difficulty,
+                        category=get_field(row, "category") or "四级"
+                    )
+                    self.words.append(word)
+                    existing_words.add(word_text)
+                    imported_count += 1
+                except Exception as e:
+                    error_rows.append(f"第 {row_num} 行：{str(e)}")
         
         if imported_count > 0:
             self._save_words()
             self.progress.total_words = len(self.words)
             self._save_progress()
         
-        return imported_count
+        return imported_count, error_rows
     
     def get_words_for_level(self, level: int, count: int = 10) -> List[Word]:
         available_words = [w for w in self.words if not w.is_mastered]
